@@ -62,7 +62,7 @@
   {
    "key": "dsa",
    "label": "Digital Services Act",
-   "events": 7
+   "events": 8
   },
   {
    "key": "health_data",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Comissão Europeia",
-   "events": 23
+   "events": 26
   },
   {
    "name": "Parlamento Europeu",
@@ -151,7 +151,7 @@
   },
   {
    "label": "Consulta pública",
-   "events": 22
+   "events": 25
   },
   {
    "label": "Guideline / orientação",
@@ -175,12 +175,12 @@
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 44
+   "changes": 45
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 43
+   "changes": 44
   },
   {
    "slug": "saas",
@@ -195,7 +195,7 @@
   {
    "slug": "marketplaces",
    "name": "Marketplaces",
-   "changes": 41
+   "changes": 42
   },
   {
    "slug": "saude",
@@ -225,7 +225,7 @@
   {
    "slug": "martech",
    "name": "MarTech",
-   "changes": 12
+   "changes": 13
   },
   {
    "slug": "modelos-de-fundacao",
@@ -266,6 +266,11 @@
    "slug": "utilities",
    "name": "Utilities e Água",
    "changes": 1
+  },
+  {
+   "slug": "manufatura",
+   "name": "Manufatura",
+   "changes": 2
   }
  ],
  "companies": [
