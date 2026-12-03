@@ -1,10 +1,67 @@
 {
   "meta": {
     "descricao": "Registro de atualizações do monitor: cada execução da coleta registra saúde das fontes, mudanças detectadas (com fonte oficial e data de detecção) e métricas HTTP.",
-    "execucao": "2026-12-02",
-    "mudancas_total": 205
+    "execucao": "2026-12-03",
+    "mudancas_total": 209
   },
   "mudancas": [
+    {
+      "data": "2026-12-02",
+      "titulo": "Statement by President von der Leyen at the European Tech Creators Summit",
+      "descricao": "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w...",
+      "tipo": "novo comunicado oficial",
+      "orgao": "eu_commission",
+      "item": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_statement_26_2671",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "fonte_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-03",
+      "timestamp_execucao": "2026-12-03T02:04:03-03:00",
+      "id_execucao": "run_2026_12_03_0204"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+      "descricao": "European Commission Press release Brussels, 02 Dec 2026 One year after launching the EU Agenda for Cities, Executive Vice-President for Cohesion and Reforms Raffaele Fitto hosts today a high-level event with urban leaders and EU and international partners to take stock of progress and set the next phase of action.",
+      "tipo": "novo comunicado oficial",
+      "orgao": "eu_commission",
+      "item": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2665",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "fonte_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-03",
+      "timestamp_execucao": "2026-12-03T02:04:03-03:00",
+      "id_execucao": "run_2026_12_03_0204"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Commission adopts first action plan to support women in research, innovation and startups",
+      "descricao": "European Commission Press release Brussels, 02 Dec 2026 Today, the European Commission adopted its first-ever Action Plan for Women in Research, Innovation and Startups, launching a new EU-wide push to close persistent gender gaps in these careers and help more women turn ideas into inventions, patents and successful businesses.",
+      "tipo": "adoção/publicação",
+      "orgao": "eu_commission",
+      "item": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2657",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "fonte_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-03",
+      "timestamp_execucao": "2026-12-03T02:04:03-03:00",
+      "id_execucao": "run_2026_12_03_0204"
+    },
     {
       "data": "2026-12-01",
       "titulo": "Commission welcomes political agreement on an EU Digital Travel system for easier and safer travel",
@@ -3851,6 +3908,22 @@
       "id_execucao": "run_2026_09_21_1218"
     },
     {
+      "data": "2025-06-19",
+      "titulo": "Novo procedimento monitorado: 2025/2112(INI)",
+      "descricao": "2025/2112(INI) (Registro automático a partir de fontes oficiais; aguardando curadoria.)",
+      "tipo": "novo procedimento",
+      "proposicao": "ue_2025_2112_ini",
+      "fonte_url": "https://data.europarl.europa.eu/api/v2/procedures/2025-2112?format=application/ld%2Bjson",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "data_deteccao": "2026-12-01",
+      "fonte": "Parlamento Europeu — Open Data Portal v2",
+      "url_oficial": "https://data.europarl.europa.eu/api/v2/procedures/2025-2112?format=application/ld%2Bjson",
+      "timestamp_execucao": "2026-12-01T20:54:17-03:00",
+      "id_execucao": "run_2026_12_01_2054"
+    },
+    {
       "data": "2025-03-13",
       "titulo": "Novo procedimento monitorado: 2025/2060(INI)",
       "descricao": "2025/2060(INI) (Registro automático a partir de fontes oficiais; aguardando curadoria.)",
@@ -3881,25 +3954,485 @@
       "url_oficial": "https://data.europarl.europa.eu/api/v2/procedures/2025-2056?format=application/ld%2Bjson",
       "timestamp_execucao": "2026-09-21T17:33:01-03:00",
       "id_execucao": "run_2026_09_21_1733"
-    },
-    {
-      "data": "2025-06-19",
-      "titulo": "Novo procedimento monitorado: 2025/2112(INI)",
-      "descricao": "2025/2112(INI) (Registro automático a partir de fontes oficiais; aguardando curadoria.)",
-      "tipo": "novo procedimento",
-      "proposicao": "ue_2025_2112_ini",
-      "fonte_url": "https://data.europarl.europa.eu/api/v2/procedures/2025-2112?format=application/ld%2Bjson",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "data_deteccao": "2026-12-01",
-      "fonte": "Parlamento Europeu — Open Data Portal v2",
-      "url_oficial": "https://data.europarl.europa.eu/api/v2/procedures/2025-2112?format=application/ld%2Bjson",
-      "timestamp_execucao": "2026-12-01T20:54:17-03:00",
-      "id_execucao": "run_2026_12_01_2054"
     }
   ],
   "execucoes": [
+    {
+      "id": "run_2026_12_03_0204",
+      "data_hora": "2026-12-03T02:04:03-03:00",
+      "tipo": "atualizacao",
+      "status": "parcial",
+      "motor": {
+        "orcamento_segundos": 1500,
+        "max_novas": 25,
+        "workers": 5,
+        "http_concorrencia": 4
+      },
+      "procedimentos_monitorados": 5,
+      "sugestoes_curadoria": [],
+      "resumo": "Verificação automática: 5 fichas consultadas, 5 procedimentos atualizados, 0 novos, 0 mudanças detectadas, 0 eventos adicionados.",
+      "procedimentos_verificados": 5,
+      "procedimentos_atualizados": 5,
+      "novos_procedimentos": 0,
+      "proposicoes_verificadas": 5,
+      "proposicoes_atualizadas": 5,
+      "novas_proposicoes": 0,
+      "novas_leis_regulamentos": 0,
+      "mudancas_detectadas": 0,
+      "eventos_adicionados": 0,
+      "fontes_consultadas": [
+        "Comissão Europeia — Have Your Say (agenda de consultas)",
+        "EUR-Lex — busca oficial (descoberta de procedimentos)",
+        "Parlamento Europeu — Open Data Portal v2 (eventos do procedimento)",
+        "Parlamento Europeu — Open Data Portal v2 (procedures, ficha do dossiê)"
+      ],
+      "erros": [],
+      "observacao": "Nada foi inventado: todos os registros novos ou alterados citam a URL oficial. Registros automáticos aguardam curadoria editorial. Status global: PARCIAL — fontes com falha: ai_office, edps, eu_council, eu_parliament.",
+      "duracao_segundos": 24,
+      "orcamento_segundos": 1500,
+      "orcamento_restante_segundos": 1475,
+      "fases_segundos": {
+        "agenda_consultas": 1.4,
+        "atualizacao_procedimentos": 2.5,
+        "descoberta_procedimentos": 7.4,
+        "fontes_multiorgao": 13.2
+      },
+      "http": {
+        "chamadas": 18,
+        "cache": 0,
+        "falhas": 0,
+        "tempo_total": 10.8,
+        "por_endpoint": {
+          "comissao:info/law/better-regulation": {
+            "chamadas": 2,
+            "falhas": 0,
+            "tempo_total": 0.84
+          },
+          "eurlex:search.html": {
+            "chamadas": 10,
+            "falhas": 0,
+            "tempo_total": 3.76
+          },
+          "parlamento:api/v2/procedures": {
+            "chamadas": 5,
+            "falhas": 0,
+            "tempo_total": 5.92
+          },
+          "parlamento:legislative-train/theme-a-europe-fit-for-the-digital-age": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 0.29
+          }
+        }
+      },
+      "fim": "2026-12-03T02:04:27-03:00",
+      "procedimentos_pendentes": 0,
+      "procedimentos_distintos_verificados": 5,
+      "proposicoes_monitoradas": 5,
+      "proposicoes_pendentes": 0,
+      "cobertura_pct": 100.0,
+      "snapshot_dataset": {
+        "proposicoes_total": 5,
+        "por_situacao": {
+          "em_tramitacao": 5
+        },
+        "normas_total": 2,
+        "eventos_total": 1,
+        "mudancas_registradas": 209
+      },
+      "descoberta_candidatos": 0,
+      "descoberta_adiada": 0,
+      "fontes_monitoradas": {
+        "ai_office": {
+          "nome": "European AI Office — Comissão Europeia (digital-strategy)",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-03T02:04:14-03:00",
+          "ultima_execucao_ok": null,
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 6,
+          "duracao_segundos": 1.2,
+          "endpoints": [
+            "https://digital-strategy.ec.europa.eu/en/news?type=5%7C13",
+            "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+            "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+            "https://digital-strategy.ec.europa.eu/en/policies/general-purpose-ai",
+            "https://digital-strategy.ec.europa.eu/en/ai-act"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "notícias e comunicados do portal",
+            "página da AI Office (políticas e ações)",
+            "AI Act — quadro regulatório e implementação",
+            "General-Purpose AI — página oficial",
+            "AI Act — página do serviço"
+          ],
+          "canais_falhos_obrigatorios": [
+            "notícias e comunicados do portal"
+          ],
+          "canais_opcionais_falhos": [
+            "página da AI Office (políticas e ações)",
+            "AI Act — quadro regulatório e implementação",
+            "General-Purpose AI — página oficial",
+            "AI Act — página do serviço"
+          ],
+          "erro_detalhe": "notícias e comunicados do portal: ModuleNotFoundError: No module named 'eu_parsers'; página da AI Office (políticas e ações): ModuleNotFoundError: No module named 'eu_parsers'; AI Act — quadro regulatório e implementação: ModuleNotFoundError: No module named 'eu_parsers'; General-Purpose AI — página oficial: ModuleNotFoundError: No module named 'eu_parsers'",
+          "atos_registrados": 0,
+          "atos_descartados_por_retencao": 0
+        },
+        "edpb": {
+          "nome": "EDPB — European Data Protection Board",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-03T02:04:25-03:00",
+          "ultima_execucao_ok": "2026-12-03T02:04:27-03:00",
+          "itens_consultados": 10,
+          "itens_relevantes": 10,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 0.6,
+          "endpoints": [
+            "https://www.edpb.europa.eu/feed/news_en"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias e guidelines (RSS oficial)",
+              "url": "https://www.edpb.europa.eu/feed/news_en",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 10
+            }
+          ],
+          "canais_ok": [
+            "notícias e guidelines (RSS oficial)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 33,
+          "atos_descartados_por_retencao": 0
+        },
+        "edps": {
+          "nome": "EDPS — European Data Protection Supervisor",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-03T02:04:25-03:00",
+          "ultima_execucao_ok": null,
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 4,
+          "duracao_segundos": 2.0,
+          "endpoints": [
+            "https://www.edps.europa.eu/press-publications/press-news/press-releases_en",
+            "https://www.edps.europa.eu/press-publications/press-news/news_en",
+            "https://www.edps.europa.eu/data-protection/our-work/publications_en"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "press releases (listagem oficial)",
+            "notícias oficiais (listagem)",
+            "publicações (opiniões e guidelines)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "press releases (listagem oficial)"
+          ],
+          "canais_opcionais_falhos": [
+            "notícias oficiais (listagem)",
+            "publicações (opiniões e guidelines)"
+          ],
+          "erro_detalhe": "press releases (listagem oficial): ModuleNotFoundError: No module named 'eu_parsers'; notícias oficiais (listagem): ModuleNotFoundError: No module named 'eu_parsers'; publicações (opiniões e guidelines): HTML indisponível: https://www.edps.europa.eu/data-protection/our-work/publications_en (HTTP 404); nenhum canal respondeu — press releases (listagem oficial): ModuleNotFoundError: No module named 'eu_parsers'; notícias oficiais (listagem): ModuleNotFoundError: No module named 'eu_parsers'; publicações (opiniões e guidelines): HTML indisponível: https://www.edps.europa.eu/data-protection/our-work/publications_en (HTTP 404)",
+          "atos_registrados": 0,
+          "atos_descartados_por_retencao": 0
+        },
+        "eu_commission": {
+          "nome": "Comissão Europeia — Press Corner e Have Your Say",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-03T02:04:16-03:00",
+          "ultima_execucao_ok": null,
+          "itens_consultados": 10,
+          "itens_relevantes": 3,
+          "itens_descartados": 7,
+          "itens_duplicados": 0,
+          "revisao_pendente": 3,
+          "novidades": 3,
+          "erros": 3,
+          "duracao_segundos": 1.4,
+          "endpoints": [
+            "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+            "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives_en?page=1",
+            "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives_en?page=2",
+            "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives_en?keywords={topico}"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "comunicados oficiais (Press Corner, RSS)",
+              "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 3
+            }
+          ],
+          "canais_ok": [
+            "comunicados oficiais (Press Corner, RSS)"
+          ],
+          "canais_falhos": [
+            "consultas públicas e calls for evidence (Have Your Say)",
+            "consultas públicas (Have Your Say, página 2)",
+            "consultas por tema (Have Your Say, keywords)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "consultas públicas e calls for evidence (Have Your Say)"
+          ],
+          "canais_opcionais_falhos": [
+            "consultas públicas (Have Your Say, página 2)",
+            "consultas por tema (Have Your Say, keywords)"
+          ],
+          "erro_detalhe": "consultas públicas e calls for evidence (Have Your Say): ModuleNotFoundError: No module named 'eu_parsers'; consultas públicas (Have Your Say, página 2): ModuleNotFoundError: No module named 'eu_parsers'; consultas por tema (Have Your Say, keywords): ModuleNotFoundError: No module named 'eu_parsers'",
+          "atos_registrados": 58,
+          "atos_descartados_por_retencao": 0
+        },
+        "eu_council": {
+          "nome": "Conselho da UE — Registro público de documentos",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-03T02:04:16-03:00",
+          "ultima_execucao_ok": null,
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 4,
+          "duracao_segundos": 0.4,
+          "endpoints": [
+            "https://www.consilium.europa.eu/en/documents/public-register/latest/",
+            "https://www.consilium.europa.eu/en/documents/public-register/latest/?page=2",
+            "https://www.consilium.europa.eu/en/documents/public-register/preparatory-legislative-documents/"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "últimos documentos adicionados ao registro",
+            "últimos documentos (página 2)",
+            "documentos legislativos preparatórios (página 1)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "últimos documentos adicionados ao registro"
+          ],
+          "canais_opcionais_falhos": [
+            "últimos documentos (página 2)",
+            "documentos legislativos preparatórios (página 1)"
+          ],
+          "erro_detalhe": "últimos documentos adicionados ao registro: HTML indisponível: https://www.consilium.europa.eu/en/documents/public-register/latest/ (HTTP 403); últimos documentos (página 2): HTML indisponível: https://www.consilium.europa.eu/en/documents/public-register/latest/?page=2 (HTTP 403); documentos legislativos preparatórios (página 1): HTML indisponível: https://www.consilium.europa.eu/en/documents/public-register/preparatory-legislative-documents/ (HTTP 403); nenhum canal respondeu — últimos documentos adicionados ao registro: HTML indisponível: https://www.consilium.europa.eu/en/documents/public-register/latest/ (HTTP 403); últimos documentos (página 2): HTML indisponível: https://www.consilium.europa.eu/en/documents/public-register/latest/?page=2 (HTTP 403); documentos legislativos preparatórios (página 1): HTML indisponível: https://www.consilium.europa.eu/en/documents/public-register/preparatory-legislative-documents/ (HTTP 403)",
+          "atos_registrados": 0,
+          "atos_descartados_por_retencao": 0
+        },
+        "eu_parliament": {
+          "nome": "Parlamento Europeu — Open Data Portal v2 / Legislative Train",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-03T02:04:18-03:00",
+          "ultima_execucao_ok": null,
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 6,
+          "duracao_segundos": 6.7,
+          "endpoints": [
+            "https://data.europarl.europa.eu/api/v2/procedures?parliamentary_term=10&limit=100&format=application/ld%2Bjson",
+            "https://data.europarl.europa.eu/api/v2/procedures?text={topico}&limit=25&format=application/ld%2Bjson",
+            "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age",
+            "https://www.europarl.europa.eu/legislative-train/file-artificial-intelligence-act",
+            "https://www.europarl.europa.eu/news/en/press-room?keywords={topico}"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "API v2 — procedimentos do termo parlamentar corrente",
+            "API v2 — procedimentos de IA (busca por texto)",
+            "Legislative Train — Europe fit for the digital age",
+            "Legislative Train — unicidade e poderes de execução",
+            "sala de imprensa — por tema"
+          ],
+          "canais_falhos_obrigatorios": [
+            "API v2 — procedimentos do termo parlamentar corrente"
+          ],
+          "canais_opcionais_falhos": [
+            "API v2 — procedimentos de IA (busca por texto)",
+            "Legislative Train — Europe fit for the digital age",
+            "Legislative Train — unicidade e poderes de execução",
+            "sala de imprensa — por tema"
+          ],
+          "erro_detalhe": "API v2 — procedimentos do termo parlamentar corrente: ModuleNotFoundError: No module named 'eu_parsers'; API v2 — procedimentos de IA (busca por texto): JSON indisponível: https://data.europarl.europa.eu/api/v2/procedures?text=artificial%20intelligence&limit=25&format=application/ld%2Bjson; Legislative Train — Europe fit for the digital age: ModuleNotFoundError: No module named 'eu_parsers'; Legislative Train — unicidade e poderes de execução: ModuleNotFoundError: No module named 'eu_parsers'",
+          "atos_registrados": 0,
+          "atos_descartados_por_retencao": 0
+        },
+        "eurlex": {
+          "nome": "EUR-Lex — Jornal Oficial da União Europeia (Publications Office)",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-03T02:04:15-03:00",
+          "ultima_execucao_ok": null,
+          "itens_consultados": 100,
+          "itens_relevantes": 0,
+          "itens_descartados": 1,
+          "itens_duplicados": 99,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 3,
+          "duracao_segundos": 0.4,
+          "endpoints": [
+            "https://eur-lex.europa.eu/search.html?text=%22{topico}%22&scope=EURLEX&type=quick&amount=25&page=1&DD_YEAR={year}",
+            "https://eur-lex.europa.eu/search.html?text=%22{topico}%22&scope=EURLEX&type=quick&amount=25&page=1&DD_YEAR={prev_year}",
+            "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos do Jornal Oficial — série L (RSS oficial)",
+              "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+              "itens_brutos": 100,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "atos do Jornal Oficial — série L (RSS oficial)"
+          ],
+          "canais_falhos": [
+            "busca por tema (legislação do ano corrente)",
+            "busca por tema (legislação do ano anterior)",
+            "AI Act — versão consolidada (ato âncora)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "busca por tema (legislação do ano corrente)"
+          ],
+          "canais_opcionais_falhos": [
+            "busca por tema (legislação do ano anterior)",
+            "AI Act — versão consolidada (ato âncora)"
+          ],
+          "erro_detalhe": "busca por tema (legislação do ano corrente): ModuleNotFoundError: No module named 'eu_parsers'; busca por tema (legislação do ano anterior): ModuleNotFoundError: No module named 'eu_parsers'; AI Act — versão consolidada (ato âncora): ModuleNotFoundError: No module named 'eu_parsers'",
+          "atos_registrados": 0,
+          "atos_descartados_por_retencao": 0
+        },
+        "eurlex_motor": {
+          "nome": "EUR-Lex — busca oficial (motor legislativo)",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-03T02:04:03-03:00",
+          "ultima_execucao_ok": "2026-12-03T02:04:03-03:00",
+          "itens_consultados": 10,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 10,
+          "falhas_http": 0,
+          "endpoints": [
+            "https://eur-lex.europa.eu/"
+          ],
+          "canais_ok": [
+            "eurlex_motor:search.html"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "parlamento": {
+          "nome": "Parlamento Europeu — Open Data Portal v2 (motor legislativo)",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-03T02:04:03-03:00",
+          "ultima_execucao_ok": "2026-12-03T02:04:03-03:00",
+          "itens_consultados": 5,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 6,
+          "falhas_http": 0,
+          "endpoints": [
+            "https://data.europarl.europa.eu/"
+          ],
+          "canais_ok": [
+            "parlamento:api/v2/procedures",
+            "parlamento:legislative-train/theme-a-europe-fit-for-the-digital-age"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        }
+      },
+      "status_global": "PARCIAL",
+      "fontes_falha": [
+        "ai_office",
+        "edps",
+        "eu_council",
+        "eu_parliament"
+      ],
+      "fontes_parciais": [
+        "eu_commission",
+        "eurlex"
+      ],
+      "http_fontes": {
+        "chamadas": 27,
+        "falhas": 7,
+        "cache": 0,
+        "tempo_total": 8.3,
+        "por_orgao": {
+          "ai_office": {
+            "chamadas": 5,
+            "falhas": 0,
+            "tempo_total": 1.21
+          },
+          "eurlex": {
+            "chamadas": 4,
+            "falhas": 0,
+            "tempo_total": 0.44
+          },
+          "eu_council": {
+            "chamadas": 3,
+            "falhas": 3,
+            "tempo_total": 0.45
+          },
+          "eu_commission": {
+            "chamadas": 4,
+            "falhas": 0,
+            "tempo_total": 1.42
+          },
+          "eu_parliament": {
+            "chamadas": 7,
+            "falhas": 3,
+            "tempo_total": 2.19
+          },
+          "edpb": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 0.59
+          },
+          "edps": {
+            "chamadas": 3,
+            "falhas": 1,
+            "tempo_total": 2.0
+          }
+        }
+      },
+      "novidades_multiorgao": {
+        "ai_office": 0,
+        "eurlex": 0,
+        "eu_council": 0,
+        "eu_commission": 3,
+        "eu_parliament": 0,
+        "edpb": 0,
+        "edps": 0
+      },
+      "mudancas_multiorgao": 3
+    },
     {
       "id": "run_2026_12_02_0306",
       "data_hora": "2026-12-02T03:06:59-03:00",

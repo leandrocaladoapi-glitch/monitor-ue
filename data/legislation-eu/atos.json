@@ -3,15 +3,87 @@
     "descricao": "Atos, publicações, consultas e documentos das fontes oficiais da União Europeia (European AI Office, EUR-Lex, Conselho, Comissão, Parlamento, EDPB e EDPS), coletados automaticamente.",
     "chave_primaria": "id estável derivado da URL oficial",
     "nota": "Todo item traz URL oficial, instituição, fonte e as datas de detecção. A coleta usa o inglês como idioma técnico e deduplica por identificador oficial (CELEX, número de procedimento, URL canônica). Registros com relevância 'revisar' aguardam curadoria editorial. Nada é estimado.",
-    "total": 88,
+    "total": 91,
     "por_orgao": {
       "edpb": 33,
-      "eu_commission": 55
+      "eu_commission": 58
     },
-    "indice_total": 88,
-    "execucao": "2026-12-02"
+    "indice_total": 91,
+    "execucao": "2026-12-03"
   },
   "atos": [
+    {
+      "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_statement_26_2671",
+      "orgao": "eu_commission",
+      "tipo": "comunicado",
+      "titulo": "Statement by President von der Leyen at the European Tech Creators Summit",
+      "descricao": "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w...",
+      "data": "2026-12-02",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "canais": [
+        "comunicados oficiais (Press Corner, RSS)"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:c29d5ea1a9caf851",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
+      "primeira_deteccao": "2026-12-03T02:04:03-03:00",
+      "id_execucao_primeira": "run_2026_12_03_0204",
+      "historico": []
+    },
+    {
+      "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2665",
+      "orgao": "eu_commission",
+      "tipo": "comunicado",
+      "titulo": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+      "descricao": "European Commission Press release Brussels, 02 Dec 2026 One year after launching the EU Agenda for Cities, Executive Vice-President for Cohesion and Reforms Raffaele Fitto hosts today a high-level event with urban leaders and EU and international partners to take stock of progress and set the next phase of action.",
+      "data": "2026-12-02",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "canais": [
+        "comunicados oficiais (Press Corner, RSS)"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:1be95e13fe413e01",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
+      "primeira_deteccao": "2026-12-03T02:04:03-03:00",
+      "id_execucao_primeira": "run_2026_12_03_0204",
+      "historico": []
+    },
+    {
+      "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2657",
+      "orgao": "eu_commission",
+      "tipo": "comunicado",
+      "titulo": "Commission adopts first action plan to support women in research, innovation and startups",
+      "descricao": "European Commission Press release Brussels, 02 Dec 2026 Today, the European Commission adopted its first-ever Action Plan for Women in Research, Innovation and Startups, launching a new EU-wide push to close persistent gender gaps in these careers and help more women turn ideas into inventions, patents and successful businesses.",
+      "data": "2026-12-02",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "canais": [
+        "comunicados oficiais (Press Corner, RSS)"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:538ce10f0bab4ea5",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
+      "primeira_deteccao": "2026-12-03T02:04:03-03:00",
+      "id_execucao_primeira": "run_2026_12_03_0204",
+      "historico": []
+    },
     {
       "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2641",
       "orgao": "eu_commission",
@@ -174,8 +246,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:fddcdc44097b5446",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-26T12:19:35-03:00",
       "id_execucao_primeira": "run_2026_11_26_1219",
       "historico": []
@@ -246,8 +318,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7a4113c888d2a6e2",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -270,8 +342,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b6e3c64e05a9661e",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -294,8 +366,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:9caccb5b75359281",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -318,8 +390,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7b85eaf69a4b6bba",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -342,8 +414,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:59dde5b1d4ffa78a",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -366,8 +438,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7320fdde43a19fd4",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -390,8 +462,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:65ea6c22c5bba18a",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -462,8 +534,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:817efc74c48efa7d",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -558,8 +630,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:edfec22c9771da7e",
-      "ultima_verificacao": "2026-12-02T03:06:59-03:00",
-      "ultima_execucao": "run_2026_12_02_0306",
+      "ultima_verificacao": "2026-12-03T02:04:03-03:00",
+      "ultima_execucao": "run_2026_12_03_0204",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -2687,6 +2759,24 @@
         "s": null,
         "d": "2026-12-01T20:54:17-03:00",
         "v": "2026-12-02"
+      },
+      "eu_commission_ec_europa_eu_commission_presscorner_detail_en_statement_26_2671": {
+        "h": "sha1:c29d5ea1a9caf851",
+        "s": null,
+        "d": "2026-12-03T02:04:03-03:00",
+        "v": "2026-12-03"
+      },
+      "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2665": {
+        "h": "sha1:1be95e13fe413e01",
+        "s": null,
+        "d": "2026-12-03T02:04:03-03:00",
+        "v": "2026-12-03"
+      },
+      "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2657": {
+        "h": "sha1:538ce10f0bab4ea5",
+        "s": null,
+        "d": "2026-12-03T02:04:03-03:00",
+        "v": "2026-12-03"
       }
     },
     "eu_parliament": {},
@@ -2827,55 +2917,55 @@
         "h": "sha1:7a4113c888d2a6e2",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_edpb_and_dpas_from_countries_and_organisation_with_eu_adequacy_decision_take_stock_of_prog": {
         "h": "sha1:b6e3c64e05a9661e",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_the_norwegian_data_protection_authority_fines_social_garden_as_for_publishing_personal_dat": {
         "h": "sha1:9caccb5b75359281",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_italian_dpa_fines_a_company_eur_25_500_over_employee_access_rights_and_corporate_email_en": {
         "h": "sha1:7b85eaf69a4b6bba",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_italian_dpa_fines_meta_eur_805_million_for_unlawful_access_to_facebook_users_photo_galleri": {
         "h": "sha1:59dde5b1d4ffa78a",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_italian_dpa_fines_radiology_centre_and_it_provider_a_combined_eur_28_000_for_exposing_pati": {
         "h": "sha1:7320fdde43a19fd4",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_italian_dpa_fines_business_school_eur_8_000_for_unlawful_telemarketing_and_failure_to_hand": {
         "h": "sha1:65ea6c22c5bba18a",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_irish_data_protection_commission_fines_mtch_eur_11_million_following_inquiry_into_tinder_u": {
         "h": "sha1:817efc74c48efa7d",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_edpb_supports_use_of_other_models_of_contractual_clauses_for_onward_transfers_of_personal_": {
         "h": "sha1:edfec22c9771da7e",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       },
       "edpb_edpb_europa_eu_news_edpb_adopts_statement_on_review_of_the_republic_of_korea_adequacy_processor_bcr_en": {
         "h": "sha1:abab054c2c0335e3",
@@ -2887,7 +2977,7 @@
         "h": "sha1:fddcdc44097b5446",
         "s": null,
         "d": "2026-11-26T12:19:35-03:00",
-        "v": "2026-12-02"
+        "v": "2026-12-03"
       }
     },
     "edps": {}
