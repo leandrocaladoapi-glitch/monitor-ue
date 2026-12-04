@@ -62,7 +62,7 @@
   {
    "key": "dsa",
    "label": "Digital Services Act",
-   "events": 8
+   "events": 9
   },
   {
    "key": "health_data",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Comissão Europeia",
-   "events": 27
+   "events": 29
   },
   {
    "name": "Parlamento Europeu",
@@ -146,11 +146,11 @@
  ],
  "act_types": [
   {
-   "label": "Enforcement / sanção",
-   "events": 26
+   "label": "Consulta pública",
+   "events": 28
   },
   {
-   "label": "Consulta pública",
+   "label": "Enforcement / sanção",
    "events": 26
   },
   {
@@ -175,12 +175,12 @@
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 45
+   "changes": 46
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 44
+   "changes": 45
   },
   {
    "slug": "saas",
@@ -195,7 +195,7 @@
   {
    "slug": "marketplaces",
    "name": "Marketplaces",
-   "changes": 42
+   "changes": 43
   },
   {
    "slug": "saude",
@@ -225,7 +225,7 @@
   {
    "slug": "martech",
    "name": "MarTech",
-   "changes": 13
+   "changes": 14
   },
   {
    "slug": "modelos-de-fundacao",
