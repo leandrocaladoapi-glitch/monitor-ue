@@ -57,7 +57,7 @@
   {
    "key": "enforcement",
    "label": "Enforcement e sanções",
-   "events": 26
+   "events": 27
   },
   {
    "key": "dsa",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Comissão Europeia",
-   "events": 29
+   "events": 30
   },
   {
    "name": "Parlamento Europeu",
@@ -151,7 +151,7 @@
   },
   {
    "label": "Enforcement / sanção",
-   "events": 26
+   "events": 27
   },
   {
    "label": "Guideline / orientação",
@@ -170,37 +170,37 @@
   {
    "slug": "cloud",
    "name": "Cloud",
-   "changes": 40
+   "changes": 41
   },
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 46
+   "changes": 47
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 45
+   "changes": 46
   },
   {
    "slug": "saas",
    "name": "SaaS",
-   "changes": 38
+   "changes": 39
   },
   {
    "slug": "provedores-de-ia",
    "name": "Provedores de IA",
-   "changes": 35
+   "changes": 36
   },
   {
    "slug": "marketplaces",
    "name": "Marketplaces",
-   "changes": 43
+   "changes": 44
   },
   {
    "slug": "saude",
    "name": "Saúde",
-   "changes": 31
+   "changes": 32
   },
   {
    "slug": "bancos",
@@ -233,14 +233,14 @@
    "changes": 5
   },
   {
-   "slug": "hr-tech",
-   "name": "HR Tech",
-   "changes": 2
-  },
-  {
    "slug": "pharma",
    "name": "Pharma e Life Sciences",
    "changes": 3
+  },
+  {
+   "slug": "hr-tech",
+   "name": "HR Tech",
+   "changes": 2
   },
   {
    "slug": "recrutamento",

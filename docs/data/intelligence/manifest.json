@@ -1,35 +1,35 @@
 {
  "meta": {
   "generated_from": "data/legislation-eu/*.json",
-  "dataset_execution": "2026-12-09",
-  "reference_date": "2026-12-09",
+  "dataset_execution": "2026-12-10",
+  "reference_date": "2026-12-10",
   "description": "Métricas de qualidade e cobertura da camada de inteligência."
  },
- "events_total": 66,
- "events_published": 66,
+ "events_total": 67,
+ "events_published": 67,
  "events_excluded_low_confidence": 0,
- "events_excluded_no_material_relation": 38,
+ "events_excluded_no_material_relation": 39,
  "events_without_official_source": 0,
  "events_by_priority": {
   "urgent": 25,
-  "high": 4,
+  "high": 5,
   "medium": 11,
   "monitor": 26
  },
  "events_by_impact": {
   "critical": 25,
-  "high": 4,
+  "high": 5,
   "medium": 11,
   "low": 26
  },
  "confidence_min": 0.6,
- "confidence_avg": 0.739,
+ "confidence_avg": 0.737,
  "deadlines_tracked": 49,
  "deadlines_next_90_days": 0,
- "enforcement_cases": 26,
+ "enforcement_cases": 27,
  "sectors_covered": 21,
  "sectors_total": 24,
- "alerts_generated": 29,
+ "alerts_generated": 30,
  "official_hosts": [
   {
    "host": "www.edpb.europa.eu",
@@ -37,7 +37,7 @@
   },
   {
    "host": "ec.europa.eu",
-   "citations": 29
+   "citations": 30
   },
   {
    "host": "eur-lex.europa.eu",
@@ -53,6 +53,7 @@
   "re_procedimento_ue-2025-2056-ini",
   "re_procedimento_ue-2025-2060-ini",
   "re_procedimento_ue-2025-2112-ini",
+  "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-3cceb7",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-e1e332",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-82e6bf",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-da8af3",
