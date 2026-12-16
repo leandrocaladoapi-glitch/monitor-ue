@@ -79,6 +79,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb",
      "priority": "urgent",
@@ -95,12 +101,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-07e3b4",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-eur-500-000_en"
-    },
-    {
-     "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-4e4df5",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     }
    ],
    "possible_obligations": [
@@ -135,14 +135,14 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
     },
     {
-     "text": "Reportar incidentes relevantes dentro do prazo aplicável e manter gestão de vulnerabilidades.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
-     "text": "Exigir evidência de segurança dos fornecedores que tratam dados ou operam a infraestrutura crítica.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -261,6 +261,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
      "priority": "urgent",
@@ -277,12 +283,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
     }
    ],
    "possible_obligations": [
@@ -319,12 +319,12 @@
     {
      "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
      "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
      "text": "Registo do risco e do plano de correção no sistema de compliance.",
      "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -481,6 +481,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb",
      "priority": "urgent",
@@ -497,12 +503,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-07e3b4",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-eur-500-000_en"
-    },
-    {
-     "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-4e4df5",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     }
    ],
    "possible_obligations": [
@@ -537,14 +537,14 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
     },
     {
-     "text": "Reportar incidentes relevantes dentro do prazo aplicável e manter gestão de vulnerabilidades.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
-     "text": "Exigir evidência de segurança dos fornecedores que tratam dados ou operam a infraestrutura crítica.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -729,6 +729,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb",
      "priority": "urgent",
@@ -745,12 +751,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-07e3b4",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-eur-500-000_en"
-    },
-    {
-     "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-4e4df5",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     }
    ],
    "possible_obligations": [
@@ -785,14 +785,14 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
     },
     {
-     "text": "Reportar incidentes relevantes dentro do prazo aplicável e manter gestão de vulnerabilidades.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
-     "text": "Exigir evidência de segurança dos fornecedores que tratam dados ou operam a infraestrutura crítica.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -926,6 +926,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb",
      "priority": "urgent",
@@ -942,12 +948,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-07e3b4",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-eur-500-000_en"
-    },
-    {
-     "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-4e4df5",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     }
    ],
    "possible_obligations": [
@@ -982,14 +982,14 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
     },
     {
-     "text": "Reportar incidentes relevantes dentro do prazo aplicável e manter gestão de vulnerabilidades.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
-     "text": "Exigir evidência de segurança dos fornecedores que tratam dados ou operam a infraestrutura crítica.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -1117,6 +1117,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb",
      "priority": "urgent",
@@ -1133,12 +1139,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-07e3b4",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-eur-500-000_en"
-    },
-    {
-     "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-4e4df5",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     }
    ],
    "possible_obligations": [
@@ -1173,14 +1173,14 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
     },
     {
-     "text": "Reportar incidentes relevantes dentro do prazo aplicável e manter gestão de vulnerabilidades.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
-     "text": "Exigir evidência de segurança dos fornecedores que tratam dados ou operam a infraestrutura crítica.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -1301,6 +1301,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb",
      "priority": "urgent",
@@ -1317,12 +1323,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-07e3b4",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-eur-500-000_en"
-    },
-    {
-     "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-health-data-breach-the-cnil-fin-4e4df5",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     }
    ],
    "possible_obligations": [
@@ -1357,14 +1357,14 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
     },
     {
-     "text": "Reportar incidentes relevantes dentro do prazo aplicável e manter gestão de vulnerabilidades.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
-     "text": "Exigir evidência de segurança dos fornecedores que tratam dados ou operam a infraestrutura crítica.",
-     "reference": "Cibersegurança e resiliência",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-radiology-cen-e889cb"
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [
@@ -1495,6 +1495,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "priority": "urgent",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
      "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
      "priority": "urgent",
@@ -1511,12 +1517,6 @@
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
      "priority": "urgent",
      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
-     "priority": "urgent",
-     "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
     }
    ],
    "possible_obligations": [
@@ -1553,12 +1553,12 @@
     {
      "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
      "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     },
     {
      "text": "Registo do risco e do plano de correção no sistema de compliance.",
      "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
     }
    ],
    "deadlines": [

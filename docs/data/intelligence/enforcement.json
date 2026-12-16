@@ -1,11 +1,56 @@
 {
  "meta": {
-  "total": 27,
+  "total": 28,
   "description": "Enforcement monitorado a partir de fontes oficiais (EDPB, EDPS, Comissão e autoridades nacionais citadas nas decisões).",
   "structure": "Evento → empresa/setor → autoridade → base legal → decisão → consequência → lição regulatória.",
   "rule": "A base legal é a indicada pela autoridade na fonte; o monitor não a reinterpreta."
  },
  "cases": [
+  {
+   "id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+   "event": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+   "date": "2026-12-15",
+   "authority": "EDPB",
+   "company_or_sector": "Saúde",
+   "legal_basis": "Regulamento (UE) 2016/679 (RGPD) — princípios (art. 5.º) — base legal indicada pela autoridade; confirmar na decisão publicada.",
+   "legal_basis_confidence": 0.8,
+   "decision": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Article 13 (Information to be provided where personal data are collected from the data subject), Article 30 (Records of processing activities), Article 83 (General conditions for imposing administrative fines) Decision: Administrative fine Key words:",
+   "consequence": "Na prática, isto altera expectativas sobre como a organização documenta, avalia e supervisiona o uso de IA em Saúde, Educação, AdTech.",
+   "regulatory_lesson": "Lição regulatória: proteção de dados em produtos digitais é fiscalizada de forma ativa — base legal, transparência e resposta a pedidos de direitos são verificadas na prática.",
+   "affected_sectors": [
+    "Saúde",
+    "Educação",
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Pharma e Life Sciences",
+    "Provedores de IA"
+   ],
+   "affected_functions": [
+    "Data Protection Officer",
+    "Privacy",
+    "Compliance",
+    "Jurídico",
+    "Data Governance",
+    "Risk",
+    "Cybersecurity",
+    "Assuntos clínicos / regulatórios"
+   ],
+   "recommended_actions": [
+    "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+    "Testar o controlo correspondente no seu próprio processo e registar o resultado.",
+    "Levar o caso concreto à reunião de compliance com responsável nomeado.",
+    "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais."
+   ],
+   "impact_level": "critical",
+   "priority": "urgent",
+   "confidence": 0.8,
+   "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+   "official_sources": [
+    "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+   ]
+  },
   {
    "id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-610d8c",
    "event": "Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment",

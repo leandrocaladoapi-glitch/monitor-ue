@@ -52,12 +52,12 @@
   {
    "key": "edpb",
    "label": "EDPB e proteção de dados em IA",
-   "events": 32
+   "events": 33
   },
   {
    "key": "enforcement",
    "label": "Enforcement e sanções",
-   "events": 27
+   "events": 28
   },
   {
    "key": "dsa",
@@ -67,7 +67,7 @@
   {
    "key": "health_data",
    "label": "Dados de saúde e EHDS",
-   "events": 6
+   "events": 7
   },
   {
    "key": "cybersecurity",
@@ -133,11 +133,11 @@
  "regulators": [
   {
    "name": "EDPB",
-   "events": 33
+   "events": 34
   },
   {
    "name": "Comissão Europeia",
-   "events": 30
+   "events": 31
   },
   {
    "name": "Parlamento Europeu",
@@ -147,11 +147,11 @@
  "act_types": [
   {
    "label": "Consulta pública",
-   "events": 28
+   "events": 29
   },
   {
    "label": "Enforcement / sanção",
-   "events": 27
+   "events": 28
   },
   {
    "label": "Guideline / orientação",
@@ -170,17 +170,27 @@
   {
    "slug": "cloud",
    "name": "Cloud",
-   "changes": 41
+   "changes": 42
   },
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 47
+   "changes": 48
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 46
+   "changes": 47
+  },
+  {
+   "slug": "provedores-de-ia",
+   "name": "Provedores de IA",
+   "changes": 37
+  },
+  {
+   "slug": "marketplaces",
+   "name": "Marketplaces",
+   "changes": 45
   },
   {
    "slug": "saas",
@@ -188,19 +198,9 @@
    "changes": 39
   },
   {
-   "slug": "provedores-de-ia",
-   "name": "Provedores de IA",
-   "changes": 36
-  },
-  {
-   "slug": "marketplaces",
-   "name": "Marketplaces",
-   "changes": 44
-  },
-  {
    "slug": "saude",
    "name": "Saúde",
-   "changes": 32
+   "changes": 33
   },
   {
    "slug": "bancos",
@@ -213,14 +213,14 @@
    "changes": 8
   },
   {
-   "slug": "ciberseguranca",
-   "name": "Cibersegurança",
-   "changes": 6
-  },
-  {
    "slug": "energia",
    "name": "Energia",
    "changes": 7
+  },
+  {
+   "slug": "ciberseguranca",
+   "name": "Cibersegurança",
+   "changes": 6
   },
   {
    "slug": "martech",
@@ -228,14 +228,19 @@
    "changes": 14
   },
   {
+   "slug": "pharma",
+   "name": "Pharma e Life Sciences",
+   "changes": 4
+  },
+  {
    "slug": "modelos-de-fundacao",
    "name": "Modelos de Fundação (GPAI)",
    "changes": 5
   },
   {
-   "slug": "pharma",
-   "name": "Pharma e Life Sciences",
-   "changes": 3
+   "slug": "educacao",
+   "name": "Educação",
+   "changes": 5
   },
   {
    "slug": "hr-tech",
@@ -246,11 +251,6 @@
    "slug": "recrutamento",
    "name": "Recrutamento e Seleção",
    "changes": 2
-  },
-  {
-   "slug": "educacao",
-   "name": "Educação",
-   "changes": 4
   },
   {
    "slug": "fintech",
