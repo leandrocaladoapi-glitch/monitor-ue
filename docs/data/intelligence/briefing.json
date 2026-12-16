@@ -177,27 +177,27 @@
     "items": [
      {
       "sector": "Cloud",
-      "changes": 42,
+      "changes": 43,
       "slug": "cloud"
      },
      {
       "sector": "AdTech",
-      "changes": 48,
+      "changes": 50,
       "slug": "adtech"
      },
      {
       "sector": "E-commerce",
-      "changes": 47,
+      "changes": 49,
       "slug": "ecommerce"
      },
      {
       "sector": "Provedores de IA",
-      "changes": 37,
+      "changes": 38,
       "slug": "provedores-de-ia"
      },
      {
       "sector": "Marketplaces",
-      "changes": 45,
+      "changes": 47,
       "slug": "marketplaces"
      }
     ],
@@ -598,27 +598,27 @@
     "items": [
      {
       "sector": "Cloud",
-      "changes": 42,
+      "changes": 43,
       "slug": "cloud"
      },
      {
       "sector": "AdTech",
-      "changes": 48,
+      "changes": 50,
       "slug": "adtech"
      },
      {
       "sector": "E-commerce",
-      "changes": 47,
+      "changes": 49,
       "slug": "ecommerce"
      },
      {
       "sector": "Provedores de IA",
-      "changes": 37,
+      "changes": 38,
       "slug": "provedores-de-ia"
      },
      {
       "sector": "Marketplaces",
-      "changes": 45,
+      "changes": 47,
       "slug": "marketplaces"
      }
     ],

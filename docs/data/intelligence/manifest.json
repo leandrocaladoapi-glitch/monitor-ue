@@ -5,25 +5,25 @@
   "reference_date": "2026-12-16",
   "description": "Métricas de qualidade e cobertura da camada de inteligência."
  },
- "events_total": 69,
- "events_published": 69,
+ "events_total": 71,
+ "events_published": 71,
  "events_excluded_low_confidence": 0,
  "events_excluded_no_material_relation": 39,
  "events_without_official_source": 0,
  "events_by_priority": {
   "urgent": 26,
   "high": 5,
-  "medium": 11,
+  "medium": 13,
   "monitor": 27
  },
  "events_by_impact": {
   "critical": 26,
   "high": 5,
-  "medium": 11,
+  "medium": 13,
   "low": 27
  },
  "confidence_min": 0.6,
- "confidence_avg": 0.736,
+ "confidence_avg": 0.735,
  "deadlines_tracked": 50,
  "deadlines_next_90_days": 0,
  "enforcement_cases": 28,
@@ -33,11 +33,11 @@
  "official_hosts": [
   {
    "host": "www.edpb.europa.eu",
-   "citations": 34
+   "citations": 35
   },
   {
    "host": "ec.europa.eu",
-   "citations": 31
+   "citations": 32
   },
   {
    "host": "eur-lex.europa.eu",

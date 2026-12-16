@@ -3,15 +3,63 @@
     "descricao": "Atos, publicações, consultas e documentos das fontes oficiais da União Europeia (European AI Office, EUR-Lex, Conselho, Comissão, Parlamento, EDPB e EDPS), coletados automaticamente.",
     "chave_primaria": "id estável derivado da URL oficial",
     "nota": "Todo item traz URL oficial, instituição, fonte e as datas de detecção. A coleta usa o inglês como idioma técnico e deduplica por identificador oficial (CELEX, número de procedimento, URL canônica). Registros com relevância 'revisar' aguardam curadoria editorial. Nada é estimado.",
-    "total": 100,
+    "total": 102,
     "por_orgao": {
-      "edpb": 34,
-      "eu_commission": 66
+      "edpb": 35,
+      "eu_commission": 67
     },
-    "indice_total": 100,
+    "indice_total": 102,
     "execucao": "2026-12-16"
   },
   "atos": [
+    {
+      "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2849",
+      "orgao": "eu_commission",
+      "tipo": "comunicado",
+      "titulo": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+      "descricao": "European Commission Press release Brussels, 16 Dec 2026 Today, the Commission has adopted guidelines on trusted flaggers under the Digital Services Act (DSA), strengthening the DSA's objective to combat the dissemination of illegal content online, such as hate speech, terrorist content and child sexual abuse material.",
+      "data": "2026-12-16",
+      "url_oficial": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849",
+      "fonte": "Comissão Europeia — Press Corner e Have Your Say — comunicados oficiais (Press Corner, RSS)",
+      "canais": [
+        "comunicados oficiais (Press Corner, RSS)"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:e2848d588d950f08",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
+      "primeira_deteccao": "2026-12-16T12:59:33-03:00",
+      "id_execucao_primeira": "run_2026_12_16_1259",
+      "historico": []
+    },
+    {
+      "id": "edpb_edpb_europa_eu_news_edpb_adopts_opinion_on_processing_of_personal_data_about_criminal_offences_and_approves_fr",
+      "orgao": "edpb",
+      "tipo": "orientacao",
+      "titulo": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "descricao": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State. The Opinion addresses scenarios in which data controllers or processors handle personal data related to behaviours that could constitute a criminal offence, but which have not yet been the subject of any criminal proceedings. Reporting a pote",
+      "data": "2026-12-16",
+      "url_oficial": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "fonte": "EDPB — European Data Protection Board — notícias e guidelines (RSS oficial)",
+      "canais": [
+        "notícias e guidelines (RSS oficial)"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:8422bab18d6d571a",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
+      "primeira_deteccao": "2026-12-16T12:59:33-03:00",
+      "id_execucao_primeira": "run_2026_12_16_1259",
+      "historico": []
+    },
     {
       "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_speech_26_2839",
       "orgao": "eu_commission",
@@ -54,8 +102,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a4fbcb671976e6fc",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-12-15T22:14:07-03:00",
       "id_execucao_primeira": "run_2026_12_15_2214",
       "historico": []
@@ -462,8 +510,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:fddcdc44097b5446",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-26T12:19:35-03:00",
       "id_execucao_primeira": "run_2026_11_26_1219",
       "historico": []
@@ -534,8 +582,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7a4113c888d2a6e2",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -558,8 +606,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b6e3c64e05a9661e",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -582,8 +630,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:9caccb5b75359281",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -606,8 +654,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7b85eaf69a4b6bba",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -630,8 +678,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:59dde5b1d4ffa78a",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -654,8 +702,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7320fdde43a19fd4",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -678,8 +726,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:65ea6c22c5bba18a",
-      "ultima_verificacao": "2026-12-16T00:55:21-03:00",
-      "ultima_execucao": "run_2026_12_16_0055",
+      "ultima_verificacao": "2026-12-16T12:59:33-03:00",
+      "ultima_execucao": "run_2026_12_16_1259",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -3041,6 +3089,12 @@
         "s": null,
         "d": "2026-12-15T22:14:07-03:00",
         "v": "2026-12-16"
+      },
+      "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2849": {
+        "h": "sha1:e2848d588d950f08",
+        "s": null,
+        "d": "2026-12-16T12:59:33-03:00",
+        "v": "2026-12-16"
       }
     },
     "eu_parliament": {},
@@ -3247,6 +3301,12 @@
         "h": "sha1:a4fbcb671976e6fc",
         "s": null,
         "d": "2026-12-15T22:14:07-03:00",
+        "v": "2026-12-16"
+      },
+      "edpb_edpb_europa_eu_news_edpb_adopts_opinion_on_processing_of_personal_data_about_criminal_offences_and_approves_fr": {
+        "h": "sha1:8422bab18d6d571a",
+        "s": null,
+        "d": "2026-12-16T12:59:33-03:00",
         "v": "2026-12-16"
       }
     },

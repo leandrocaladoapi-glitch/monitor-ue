@@ -52,7 +52,7 @@
   {
    "key": "edpb",
    "label": "EDPB e proteção de dados em IA",
-   "events": 33
+   "events": 34
   },
   {
    "key": "enforcement",
@@ -62,7 +62,7 @@
   {
    "key": "dsa",
    "label": "Digital Services Act",
-   "events": 9
+   "events": 10
   },
   {
    "key": "health_data",
@@ -133,11 +133,11 @@
  "regulators": [
   {
    "name": "EDPB",
-   "events": 34
+   "events": 35
   },
   {
    "name": "Comissão Europeia",
-   "events": 31
+   "events": 32
   },
   {
    "name": "Parlamento Europeu",
@@ -155,7 +155,7 @@
   },
   {
    "label": "Guideline / orientação",
-   "events": 8
+   "events": 10
   },
   {
    "label": "Regulamento",
@@ -170,37 +170,37 @@
   {
    "slug": "cloud",
    "name": "Cloud",
-   "changes": 42
+   "changes": 43
   },
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 48
+   "changes": 50
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 47
+   "changes": 49
   },
   {
    "slug": "provedores-de-ia",
    "name": "Provedores de IA",
-   "changes": 37
+   "changes": 38
   },
   {
    "slug": "marketplaces",
    "name": "Marketplaces",
-   "changes": 45
+   "changes": 47
   },
   {
    "slug": "saas",
    "name": "SaaS",
-   "changes": 39
+   "changes": 40
   },
   {
    "slug": "saude",
    "name": "Saúde",
-   "changes": 33
+   "changes": 34
   },
   {
    "slug": "bancos",
@@ -218,14 +218,14 @@
    "changes": 7
   },
   {
+   "slug": "martech",
+   "name": "MarTech",
+   "changes": 15
+  },
+  {
    "slug": "ciberseguranca",
    "name": "Cibersegurança",
    "changes": 6
-  },
-  {
-   "slug": "martech",
-   "name": "MarTech",
-   "changes": 14
   },
   {
    "slug": "pharma",
