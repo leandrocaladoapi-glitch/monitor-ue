@@ -1,11 +1,56 @@
 {
  "meta": {
-  "total": 28,
+  "total": 29,
   "description": "Enforcement monitorado a partir de fontes oficiais (EDPB, EDPS, Comissão e autoridades nacionais citadas nas decisões).",
   "structure": "Evento → empresa/setor → autoridade → base legal → decisão → consequência → lição regulatória.",
   "rule": "A base legal é a indicada pela autoridade na fonte; o monitor não a reinterpreta."
  },
  "cases": [
+  {
+   "id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-a84a95",
+   "event": "Daily News 17 / 12 / 2026",
+   "date": "2026-12-17",
+   "authority": "Comissão Europeia",
+   "company_or_sector": "AdTech",
+   "legal_basis": "Base legal não explicitada no resumo oficial — verificar a decisão na fonte oficial.",
+   "legal_basis_confidence": 0.6,
+   "decision": "European Commission Daily news Brussels, 17 Dec 2026 Commission fines TikTok €1.91 billion for breaching the Digital Services Act Today, the Commission fined TikTok €1.91 billion for breaching the Digital Services...",
+   "consequence": "Na prática, isto altera expectativas sobre como a organização documenta, avalia e supervisiona o uso de IA em AdTech, Cloud, E-commerce.",
+   "regulatory_lesson": "Lição regulatória: deveres de transparência e de resposta ao regulador são cobrados com prazos curtos em plataformas digitais.",
+   "affected_sectors": [
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "MarTech",
+    "Marketplaces",
+    "Provedores de IA",
+    "SaaS",
+    "Saúde"
+   ],
+   "affected_functions": [
+    "Compliance",
+    "Jurídico",
+    "Product",
+    "Public Policy",
+    "Government Affairs",
+    "Risk",
+    "Privacy",
+    "Data Protection Officer"
+   ],
+   "recommended_actions": [
+    "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+    "Testar o controlo correspondente no seu próprio processo e registar o resultado.",
+    "Levar o caso concreto à reunião de compliance com responsável nomeado.",
+    "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais."
+   ],
+   "impact_level": "critical",
+   "priority": "urgent",
+   "confidence": 0.6,
+   "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873",
+   "official_sources": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
+   ]
+  },
   {
    "id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
    "event": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",

@@ -57,12 +57,12 @@
   {
    "key": "enforcement",
    "label": "Enforcement e sanções",
-   "events": 28
+   "events": 29
   },
   {
    "key": "dsa",
    "label": "Digital Services Act",
-   "events": 10
+   "events": 11
   },
   {
    "key": "health_data",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Comissão Europeia",
-   "events": 32
+   "events": 33
   },
   {
    "name": "Parlamento Europeu",
@@ -146,12 +146,12 @@
  ],
  "act_types": [
   {
-   "label": "Consulta pública",
+   "label": "Enforcement / sanção",
    "events": 29
   },
   {
-   "label": "Enforcement / sanção",
-   "events": 28
+   "label": "Consulta pública",
+   "events": 29
   },
   {
    "label": "Guideline / orientação",
@@ -170,37 +170,42 @@
   {
    "slug": "cloud",
    "name": "Cloud",
-   "changes": 43
+   "changes": 44
   },
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 50
+   "changes": 51
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 49
+   "changes": 50
   },
   {
    "slug": "provedores-de-ia",
    "name": "Provedores de IA",
-   "changes": 38
+   "changes": 39
   },
   {
    "slug": "marketplaces",
    "name": "Marketplaces",
-   "changes": 47
+   "changes": 48
   },
   {
    "slug": "saas",
    "name": "SaaS",
-   "changes": 40
+   "changes": 41
   },
   {
    "slug": "saude",
    "name": "Saúde",
-   "changes": 34
+   "changes": 35
+  },
+  {
+   "slug": "martech",
+   "name": "MarTech",
+   "changes": 16
   },
   {
    "slug": "bancos",
@@ -213,19 +218,14 @@
    "changes": 8
   },
   {
-   "slug": "energia",
-   "name": "Energia",
-   "changes": 7
-  },
-  {
-   "slug": "martech",
-   "name": "MarTech",
-   "changes": 15
-  },
-  {
    "slug": "ciberseguranca",
    "name": "Cibersegurança",
    "changes": 6
+  },
+  {
+   "slug": "energia",
+   "name": "Energia",
+   "changes": 7
   },
   {
    "slug": "pharma",
