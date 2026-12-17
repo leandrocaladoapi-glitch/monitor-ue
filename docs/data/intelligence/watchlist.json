@@ -52,12 +52,12 @@
   {
    "key": "edpb",
    "label": "EDPB e proteção de dados em IA",
-   "events": 34
+   "events": 38
   },
   {
    "key": "enforcement",
    "label": "Enforcement e sanções",
-   "events": 29
+   "events": 33
   },
   {
    "key": "dsa",
@@ -133,7 +133,7 @@
  "regulators": [
   {
    "name": "EDPB",
-   "events": 35
+   "events": 39
   },
   {
    "name": "Comissão Europeia",
@@ -147,7 +147,7 @@
  "act_types": [
   {
    "label": "Enforcement / sanção",
-   "events": 29
+   "events": 33
   },
   {
    "label": "Consulta pública",
@@ -170,37 +170,37 @@
   {
    "slug": "cloud",
    "name": "Cloud",
-   "changes": 44
+   "changes": 48
   },
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 51
+   "changes": 55
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 50
+   "changes": 54
   },
   {
    "slug": "provedores-de-ia",
    "name": "Provedores de IA",
-   "changes": 39
+   "changes": 43
   },
   {
    "slug": "marketplaces",
    "name": "Marketplaces",
-   "changes": 48
+   "changes": 52
   },
   {
    "slug": "saas",
    "name": "SaaS",
-   "changes": 41
+   "changes": 45
   },
   {
    "slug": "saude",
    "name": "Saúde",
-   "changes": 35
+   "changes": 39
   },
   {
    "slug": "martech",
@@ -228,6 +228,11 @@
    "changes": 7
   },
   {
+   "slug": "educacao",
+   "name": "Educação",
+   "changes": 6
+  },
+  {
    "slug": "pharma",
    "name": "Pharma e Life Sciences",
    "changes": 4
@@ -235,11 +240,6 @@
   {
    "slug": "modelos-de-fundacao",
    "name": "Modelos de Fundação (GPAI)",
-   "changes": 5
-  },
-  {
-   "slug": "educacao",
-   "name": "Educação",
    "changes": 5
   },
   {

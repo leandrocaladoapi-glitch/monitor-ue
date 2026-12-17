@@ -23,16 +23,52 @@
       "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
      },
      {
-      "title": "Daily News 17 / 12 / 2026",
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
       "impact_level": "critical",
       "priority": "urgent",
-      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-a84a95",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+      "sectors": [
+       "Educação",
+       "AdTech",
+       "Cloud"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+     },
+     {
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-courier-compan-2b1b95",
       "sectors": [
        "AdTech",
        "Cloud",
        "E-commerce"
       ],
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
+     },
+     {
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-housing-commun-b085ab",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
+     },
+     {
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-lumus-foundati-e65863",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
      }
     ],
     "empty_message": "Nenhuma mudança crítica nova na fonte oficial neste recorte."
@@ -54,16 +90,55 @@
       "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
      },
      {
-      "title": "Daily News 17 / 12 / 2026",
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
       "impact_level": "critical",
       "priority": "urgent",
-      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-a84a95",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+      "sectors": [
+       "Educação",
+       "AdTech",
+       "Cloud"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+      "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
+     },
+     {
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-courier-compan-2b1b95",
       "sectors": [
        "AdTech",
        "Cloud",
        "E-commerce"
       ],
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873",
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+      "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
+     },
+     {
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-housing-commun-b085ab",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+      "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
+     },
+     {
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-lumus-foundati-e65863",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
       "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
      }
     ],
@@ -127,28 +202,52 @@
     "title": "4. Enforcement",
     "items": [
      {
-      "title": "Daily News 17 / 12 / 2026",
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
       "impact_level": "critical",
       "priority": "urgent",
-      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-a84a95",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+      "sectors": [
+       "Educação",
+       "AdTech",
+       "Cloud"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+     },
+     {
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-courier-compan-2b1b95",
       "sectors": [
        "AdTech",
        "Cloud",
        "E-commerce"
       ],
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
      },
      {
-      "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
       "impact_level": "critical",
       "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-housing-commun-b085ab",
       "sectors": [
-       "Saúde",
-       "Educação",
-       "AdTech"
+       "AdTech",
+       "Cloud",
+       "E-commerce"
       ],
-      "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
+     },
+     {
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-lumus-foundati-e65863",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
      }
     ],
     "empty_message": "Nenhuma decisão de enforcement nova registada nas fontes monitoradas."
@@ -177,27 +276,27 @@
     "items": [
      {
       "sector": "Cloud",
-      "changes": 44,
+      "changes": 48,
       "slug": "cloud"
      },
      {
       "sector": "AdTech",
-      "changes": 51,
+      "changes": 55,
       "slug": "adtech"
      },
      {
       "sector": "E-commerce",
-      "changes": 50,
+      "changes": 54,
       "slug": "ecommerce"
      },
      {
       "sector": "Provedores de IA",
-      "changes": 39,
+      "changes": 43,
       "slug": "provedores-de-ia"
      },
      {
       "sector": "Marketplaces",
-      "changes": 48,
+      "changes": 52,
       "slug": "marketplaces"
      }
     ],
@@ -207,28 +306,40 @@
     "title": "8. O que acompanhar na próxima semana",
     "items": [
      {
-      "title": "Obrigações de alto risco — Anexo III",
-      "reason": "Regulamento (UE) 2026/1744 — Digital Omnibus on AI · 350 dias",
-      "event_id": "re_norma_32026r1744",
-      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
+      "title": "Daily News 17 / 12 / 2026",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-a84a95",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
      },
      {
-      "title": "Obrigações de alto risco — Anexo III",
-      "reason": "Regulamento (UE) 2024/1689 — AI Act · 350 dias",
-      "event_id": "re_norma_32024r1689",
-      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+      "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+      "impact_level": "medium",
+      "priority": "medium",
+      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-587955",
+      "sectors": [
+       "AdTech",
+       "E-commerce",
+       "MarTech"
+      ],
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849"
      },
      {
-      "title": "Obrigações de alto risco — Anexo III",
-      "reason": "2021/0106(COD) · 350 dias",
-      "event_id": "re_procedimento_ue-2021-0106-cod",
-      "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
-     },
-     {
-      "title": "Obrigações de alto risco — Anexo I",
-      "reason": "Regulamento (UE) 2026/1744 — Digital Omnibus on AI · 594 dias",
-      "event_id": "re_norma_32026r1744",
-      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "impact_level": "medium",
+      "priority": "medium",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-adopts-opinion-on-processi-f9ec0e",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en"
      }
     ],
     "empty_message": "Sem item adicional para acompanhamento; manter a watchlist ativa."
@@ -435,52 +546,52 @@
     "title": "4. Enforcement",
     "items": [
      {
-      "title": "Daily News 17 / 12 / 2026",
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
       "impact_level": "critical",
       "priority": "urgent",
-      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-a84a95",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
       "sectors": [
-       "AdTech",
-       "Cloud",
-       "E-commerce"
-      ],
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
-     },
-     {
-      "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-      "impact_level": "critical",
-      "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-      "sectors": [
-       "Saúde",
        "Educação",
-       "AdTech"
-      ],
-      "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-     },
-     {
-      "title": "Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment",
-      "impact_level": "high",
-      "priority": "high",
-      "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-610d8c",
-      "sectors": [
-       "E-commerce",
        "AdTech",
        "Cloud"
       ],
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738"
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
      },
      {
-      "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
       "impact_level": "critical",
       "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-hellenic-dpa-fines-teleperforma-4b50d7",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-courier-compan-2b1b95",
       "sectors": [
        "AdTech",
        "Cloud",
        "E-commerce"
       ],
-      "source_url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en"
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
+     },
+     {
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-housing-commun-b085ab",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
+     },
+     {
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-lumus-foundati-e65863",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
      }
     ],
     "empty_message": "Nenhuma decisão de enforcement nova registada nas fontes monitoradas."
@@ -598,27 +709,27 @@
     "items": [
      {
       "sector": "Cloud",
-      "changes": 44,
+      "changes": 48,
       "slug": "cloud"
      },
      {
       "sector": "AdTech",
-      "changes": 51,
+      "changes": 55,
       "slug": "adtech"
      },
      {
       "sector": "E-commerce",
-      "changes": 50,
+      "changes": 54,
       "slug": "ecommerce"
      },
      {
       "sector": "Provedores de IA",
-      "changes": 39,
+      "changes": 43,
       "slug": "provedores-de-ia"
      },
      {
       "sector": "Marketplaces",
-      "changes": 48,
+      "changes": 52,
       "slug": "marketplaces"
      }
     ],
@@ -652,6 +763,18 @@
       "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
      },
      {
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+      "sectors": [
+       "Educação",
+       "AdTech",
+       "Cloud"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+     },
+     {
       "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
       "impact_level": "critical",
       "priority": "urgent",
@@ -662,18 +785,6 @@
        "Cloud"
       ],
       "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
-     },
-     {
-      "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-      "impact_level": "critical",
-      "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-      "sectors": [
-       "Educação",
-       "AdTech",
-       "Cloud"
-      ],
-      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
      }
     ],
     "empty_message": "Sem item adicional para acompanhamento; manter a watchlist ativa."

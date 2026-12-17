@@ -1,6 +1,6 @@
 {
  "meta": {
-  "total": 32,
+  "total": 36,
   "description": "Alertas em formato executivo, gerados a partir de eventos com fonte oficial.",
   "filters": [
    "setor",
@@ -325,6 +325,49 @@
     "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
    ],
    "text": "ALERTA REGULATÓRIO\n\nEvento:\nHealth data breach: the CNIL fined Hôpital Privé de la Loire 500 000 EUR\n\nImpacto:\nCRÍTICO\n\nAfeta:\nSaúde, Cibersegurança, AdTech, Bancos\n\nÁreas internas:\nData Protection Officer, Privacy, Compliance, Jurídico, Data Governance\n\nO que mudou:\nBackground information Date of final decision: 3 September 2026 National case Controller: Hôpital Privé de la Loire Legal Reference: Article 32 (Security of processing), Article 34 (Communication of a personal data breach to the data subject), Decision: Administrative fine Keywords: Cybersecurity, Personal data breaches, Health and research Summary of the Decision Origin of the case In summer…\n\nAção recomendada:\nAtualizar a matriz de risco com o padrão sancionado nesta decisão.\n\nPrazo:\nSem prazo futuro datado na fonte oficial.\n\nFonte oficial:\nhttps://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
+  },
+  {
+   "id": "al_re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+   "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+   "priority": "urgent",
+   "impact_level": "critical",
+   "impact_score": 88,
+   "sectors": [
+    "Educação",
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Provedores de IA"
+   ],
+   "themes": [
+    "EDPB e proteção de dados em IA",
+    "Enforcement e sanções"
+   ],
+   "regulator": "EDPB",
+   "company_types": [
+    "Plataforma digital / marketplace",
+    "Grande empresa",
+    "PME (pequena e média empresa)",
+    "Provedor de cloud, infraestrutura ou capacidade computacional"
+   ],
+   "functions": [
+    "Data Protection Officer",
+    "Privacy",
+    "Compliance",
+    "Jurídico",
+    "Data Governance"
+   ],
+   "deadline": null,
+   "deadline_label": "Sem prazo futuro datado na fonte oficial.",
+   "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+   "what_changed": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decision: Administrative fine, Compliance order Keywords: Controller/processor, Fines, Basic principles, Legal basis Summary of the Decision Origin of the case The…",
+   "recommended_action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+   "confidence": 0.8,
+   "official_sources": [
+    "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+   ],
+   "text": "ALERTA REGULATÓRIO\n\nEvento:\nPolish DPA fines food delivery platform Glovo EUR 1 404 000\n\nImpacto:\nCRÍTICO\n\nAfeta:\nEducação, AdTech, Cloud, E-commerce\n\nÁreas internas:\nData Protection Officer, Privacy, Compliance, Jurídico, Data Governance\n\nO que mudou:\nBackground information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decision: Administrative fine, Compliance order Keywords: Controller/processor, Fines, Basic principles, Legal basis Summary of the Decision Origin of the case The…\n\nAção recomendada:\nAtualizar a matriz de risco com o padrão sancionado nesta decisão.\n\nPrazo:\nSem prazo futuro datado na fonte oficial.\n\nFonte oficial:\nhttps://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
   },
   {
    "id": "al_re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
@@ -716,6 +759,135 @@
     "https://www.edpb.europa.eu/news/data-protection-commission-announces-final-decision-following-inquiry-into-the-health-service_en"
    ],
    "text": "ALERTA REGULATÓRIO\n\nEvento:\nData Protection Commission announces Final Decision following Inquiry into the Health Service Executive (HSE)\n\nImpacto:\nCRÍTICO\n\nAfeta:\nSaúde, AdTech, Cloud, E-commerce\n\nÁreas internas:\nData Protection Officer, Privacy, Compliance, Jurídico, Data Governance\n\nO que mudou:\nBackground information Date of final decision: 28 August 2026 National case Legal Reference(s): Article 5 (Principles relating to processing of personal data), Article 32 (Security of processing), Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject) Decision: Administrative fine, Compliance…\n\nAção recomendada:\nAtualizar a matriz de risco com o padrão sancionado nesta decisão.\n\nPrazo:\nSem prazo futuro datado na fonte oficial.\n\nFonte oficial:\nhttps://www.edpb.europa.eu/news/data-protection-commission-announces-final-decision-following-inquiry-into-the-health-service_en"
+  },
+  {
+   "id": "al_re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-courier-compan-2b1b95",
+   "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-courier-compan-2b1b95",
+   "priority": "urgent",
+   "impact_level": "critical",
+   "impact_score": 87,
+   "sectors": [
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Provedores de IA",
+    "SaaS"
+   ],
+   "themes": [
+    "EDPB e proteção de dados em IA",
+    "Enforcement e sanções"
+   ],
+   "regulator": "EDPB",
+   "company_types": [
+    "Plataforma digital / marketplace",
+    "Grande empresa",
+    "PME (pequena e média empresa)",
+    "Provedor de cloud, infraestrutura ou capacidade computacional"
+   ],
+   "functions": [
+    "Data Protection Officer",
+    "Privacy",
+    "Compliance",
+    "Jurídico",
+    "Data Governance"
+   ],
+   "deadline": null,
+   "deadline_label": "Sem prazo futuro datado na fonte oficial.",
+   "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+   "what_changed": "Background information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the authority of the controller and processor), Article 32 (Security of processing) Decision: Administrative fine keywords: Controller/processor, Fines, Basic…",
+   "recommended_action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+   "confidence": 0.8,
+   "official_sources": [
+    "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
+   ],
+   "text": "ALERTA REGULATÓRIO\n\nEvento:\nPolish DPA fines courier company EUR 2 728 232 for GDPR breach\n\nImpacto:\nCRÍTICO\n\nAfeta:\nAdTech, Cloud, E-commerce, Marketplaces\n\nÁreas internas:\nData Protection Officer, Privacy, Compliance, Jurídico, Data Governance\n\nO que mudou:\nBackground information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the authority of the controller and processor), Article 32 (Security of processing) Decision: Administrative fine keywords: Controller/processor, Fines, Basic…\n\nAção recomendada:\nAtualizar a matriz de risco com o padrão sancionado nesta decisão.\n\nPrazo:\nSem prazo futuro datado na fonte oficial.\n\nFonte oficial:\nhttps://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
+  },
+  {
+   "id": "al_re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-housing-commun-b085ab",
+   "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-housing-commun-b085ab",
+   "priority": "urgent",
+   "impact_level": "critical",
+   "impact_score": 87,
+   "sectors": [
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Provedores de IA",
+    "SaaS"
+   ],
+   "themes": [
+    "EDPB e proteção de dados em IA",
+    "Enforcement e sanções"
+   ],
+   "regulator": "EDPB",
+   "company_types": [
+    "Plataforma digital / marketplace",
+    "Grande empresa",
+    "PME (pequena e média empresa)",
+    "Provedor de cloud, infraestrutura ou capacidade computacional"
+   ],
+   "functions": [
+    "Data Protection Officer",
+    "Privacy",
+    "Compliance",
+    "Jurídico",
+    "Data Governance"
+   ],
+   "deadline": null,
+   "deadline_label": "Sem prazo futuro datado na fonte oficial.",
+   "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+   "what_changed": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case concerned a personal data breach involving the unauthorised disclosure of a…",
+   "recommended_action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+   "confidence": 0.8,
+   "official_sources": [
+    "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
+   ],
+   "text": "ALERTA REGULATÓRIO\n\nEvento:\nPolish DPA fines housing community EUR 1 155 for failing to notify data breach\n\nImpacto:\nCRÍTICO\n\nAfeta:\nAdTech, Cloud, E-commerce, Marketplaces\n\nÁreas internas:\nData Protection Officer, Privacy, Compliance, Jurídico, Data Governance\n\nO que mudou:\nBackground information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case concerned a personal data breach involving the unauthorised disclosure of a…\n\nAção recomendada:\nAtualizar a matriz de risco com o padrão sancionado nesta decisão.\n\nPrazo:\nSem prazo futuro datado na fonte oficial.\n\nFonte oficial:\nhttps://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
+  },
+  {
+   "id": "al_re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-lumus-foundati-e65863",
+   "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-lumus-foundati-e65863",
+   "priority": "urgent",
+   "impact_level": "critical",
+   "impact_score": 87,
+   "sectors": [
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Provedores de IA",
+    "SaaS"
+   ],
+   "themes": [
+    "EDPB e proteção de dados em IA",
+    "Enforcement e sanções"
+   ],
+   "regulator": "EDPB",
+   "company_types": [
+    "Plataforma digital / marketplace",
+    "Grande empresa",
+    "PME (pequena e média empresa)",
+    "Provedor de cloud, infraestrutura ou capacidade computacional"
+   ],
+   "functions": [
+    "Data Protection Officer",
+    "Privacy",
+    "Compliance",
+    "Jurídico",
+    "Data Governance"
+   ],
+   "deadline": null,
+   "deadline_label": "Sem prazo futuro datado na fonte oficial.",
+   "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+   "what_changed": "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject), Article 37 (Designation of the data protection officer), Article 38 (Position of the data protection officer) Decision:…",
+   "recommended_action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+   "confidence": 0.8,
+   "official_sources": [
+    "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
+   ],
+   "text": "ALERTA REGULATÓRIO\n\nEvento:\nPolish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures\n\nImpacto:\nCRÍTICO\n\nAfeta:\nAdTech, Cloud, E-commerce, Marketplaces\n\nÁreas internas:\nData Protection Officer, Privacy, Compliance, Jurídico, Data Governance\n\nO que mudou:\nBackground information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject), Article 37 (Designation of the data protection officer), Article 38 (Position of the data protection officer) Decision:…\n\nAção recomendada:\nAtualizar a matriz de risco com o padrão sancionado nesta decisão.\n\nPrazo:\nSem prazo futuro datado na fonte oficial.\n\nFonte oficial:\nhttps://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
   },
   {
    "id": "al_re_ato_edpb-edpb-europa-eu-news-hellenic-dpa-fines-teleperforma-4b50d7",

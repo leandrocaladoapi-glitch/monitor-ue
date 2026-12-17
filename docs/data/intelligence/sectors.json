@@ -22,7 +22,7 @@
     "Grande empresa",
     "PME (pequena e média empresa)"
    ],
-   "change_count": 44,
+   "change_count": 48,
    "cumulative_impact": 100,
    "top_priority": "urgent",
    "top_impact_level": "critical",
@@ -84,12 +84,12 @@
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     },
     {
-     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-     "date": "2026-11-18",
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
      "impact_level": "critical",
      "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     }
    ],
    "obligations": [
@@ -308,8 +308,8 @@
     "Grande empresa",
     "PME (pequena e média empresa)"
    ],
-   "change_count": 51,
-   "cumulative_impact": 95,
+   "change_count": 55,
+   "cumulative_impact": 96,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -370,12 +370,12 @@
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     },
     {
-     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-     "date": "2026-11-18",
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
      "impact_level": "critical",
      "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     }
    ],
    "obligations": [
@@ -594,8 +594,8 @@
     "Grande empresa",
     "PME (pequena e média empresa)"
    ],
-   "change_count": 50,
-   "cumulative_impact": 94,
+   "change_count": 54,
+   "cumulative_impact": 95,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -656,12 +656,12 @@
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     },
     {
-     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-     "date": "2026-11-18",
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
      "impact_level": "critical",
      "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     }
    ],
    "obligations": [
@@ -883,7 +883,285 @@
     "Grande empresa",
     "Startup / empresa em formação"
    ],
-   "change_count": 39,
+   "change_count": 43,
+   "cumulative_impact": 89,
+   "top_priority": "urgent",
+   "top_impact_level": "critical",
+   "recent_changes": [
+    {
+     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA EUR 300 000",
+     "date": "2026-09-11",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA 300 000 EUR",
+     "date": "2026-09-11",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-6380e0",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
+    },
+    {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "date": "2026-12-15",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
+     "date": "2026-09-21",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
+     "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
+    },
+    {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
+     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
+     "date": "2026-11-18",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
+     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+    },
+    {
+     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
+     "date": "2026-11-18",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
+     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
+    },
+    {
+     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
+     "date": "2026-10-16",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
+     "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
+    }
+   ],
+   "obligations": [
+    {
+     "text": "Acompanhamento das orientações e atos de execução aplicáveis antes de decisões de produto.",
+     "reference": "Consultas públicas e agenda",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Alinhamento da documentação interna com a terminologia e expectativas do AI Office.",
+     "reference": "Consultas públicas e agenda",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Participação em consultas e códigos de prática quando existir canal aberto.",
+     "reference": "Consultas públicas e agenda",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Base legal documentada para tratamento de dados pessoais em sistemas de IA.",
+     "reference": "Consultas públicas e agenda",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Avaliação de impacto sobre a proteção de dados (DPIA) quando exigida.",
+     "reference": "Consultas públicas e agenda",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Informação transparente sobre decisões automatizadas e revisão humana efetiva.",
+     "reference": "Consultas públicas e agenda",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
+     "confidence": 0.8
+    }
+   ],
+   "risks": [
+    {
+     "text": "Tomar decisão de arquitetura com base em orientação desatualizada.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "text": "Desalinhamento entre o produto e o entendimento da autoridade europeia.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "text": "Custo de retrabalho por implementação tardia de requisitos técnicos.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "text": "Treino ou fine-tuning sem base legal documentada.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "text": "Uso de web scraping e conteúdo pessoal sem avaliação registada.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    }
+   ],
+   "recommended_actions": [
+    {
+     "text": "Assinar as atualizações do AI Office e do registo oficial antes de cada release relevante.",
+     "owner_function": "regulatory-affairs",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
+    },
+    {
+     "text": "Registar em ata a versão da orientação usada para decidir.",
+     "owner_function": "regulatory-affairs",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
+    },
+    {
+     "text": "Envolver produto e jurídico na leitura de novas orientações.",
+     "owner_function": "regulatory-affairs",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
+    },
+    {
+     "text": "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais.",
+     "owner_function": "dpo",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
+    },
+    {
+     "text": "Atualizar a DPIA para os casos de uso afetados pela orientação mais recente.",
+     "owner_function": "dpo",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
+    },
+    {
+     "text": "Formar produto e marketing sobre limites de uso de dados pessoais.",
+     "owner_function": "dpo",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
+    }
+   ],
+   "deadlines": [
+    {
+     "date": "2026-07-21",
+     "label": "Data referida no texto oficial",
+     "days_remaining": -149,
+     "norm": "Failure to respect the rights of individuals: The CNIL fined EXTIA EUR 300 000",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "date": "2026-07-21",
+     "label": "Data referida no texto oficial",
+     "days_remaining": -149,
+     "norm": "Failure to respect the rights of individuals: The CNIL fined EXTIA 300 000 EUR",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-6380e0",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
+    },
+    {
+     "date": "2026-10-20",
+     "label": "Data referida no texto oficial",
+     "days_remaining": -58,
+     "norm": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to…",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    }
+   ],
+   "related_acts": [
+    {
+     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA EUR 300 000",
+     "act_type": "Enforcement / sanção",
+     "stage": "Consulta aberta",
+     "date": "2026-09-11",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
+    },
+    {
+     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA 300 000 EUR",
+     "act_type": "Enforcement / sanção",
+     "stage": "Consulta aberta",
+     "date": "2026-09-11",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-6380e0",
+     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
+    },
+    {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-12-15",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
+     "act_type": "Enforcement / sanção",
+     "stage": "Em plenário",
+     "date": "2026-09-21",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
+     "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
+    },
+    {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-12-17",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
+     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-11-18",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
+     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+    }
+   ],
+   "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
+   "rank": 4
+  },
+  {
+   "slug": "marketplaces",
+   "name": "Marketplaces",
+   "en": "Marketplaces",
+   "focus": "Intermediários online, deveres de informação, moderação e rastreabilidade de vendedores.",
+   "functions": [
+    "Compliance",
+    "Jurídico",
+    "AI Governance"
+   ],
+   "company_types": [
+    "Grande empresa",
+    "PME (pequena e média empresa)"
+   ],
+   "change_count": 52,
    "cumulative_impact": 87,
    "top_priority": "urgent",
    "top_impact_level": "critical",
@@ -921,6 +1199,14 @@
      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
     },
     {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
      "date": "2026-11-18",
      "impact_level": "critical",
@@ -943,14 +1229,6 @@
      "priority": "urgent",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
      "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
-    },
-    {
-     "title": "Italian DPA fines IQVIA EUR 7 000 000 for unlawful processing of patients’ health data",
-     "date": "2026-10-09",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-iqvia-eur-7-0-c1dcc4",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-iqvia-eur-7-000-000-for-unlawful-processing-of-patients-health-data_en"
     }
    ],
    "obligations": [
@@ -1126,282 +1404,13 @@
      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
     },
     {
-     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
      "act_type": "Enforcement / sanção",
      "stage": "A classificar",
-     "date": "2026-11-18",
+     "date": "2026-12-17",
      "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
-    },
-    {
-     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-     "act_type": "Enforcement / sanção",
-     "stage": "A classificar",
-     "date": "2026-11-18",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    }
-   ],
-   "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
-   "rank": 4
-  },
-  {
-   "slug": "marketplaces",
-   "name": "Marketplaces",
-   "en": "Marketplaces",
-   "focus": "Intermediários online, deveres de informação, moderação e rastreabilidade de vendedores.",
-   "functions": [
-    "Compliance",
-    "Jurídico",
-    "AI Governance"
-   ],
-   "company_types": [
-    "Grande empresa",
-    "PME (pequena e média empresa)"
-   ],
-   "change_count": 48,
-   "cumulative_impact": 86,
-   "top_priority": "urgent",
-   "top_impact_level": "critical",
-   "recent_changes": [
-    {
-     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA EUR 300 000",
-     "date": "2026-09-11",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA 300 000 EUR",
-     "date": "2026-09-11",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-6380e0",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
-    },
-    {
-     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-     "date": "2026-12-15",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
-     "date": "2026-09-21",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
-     "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
-    },
-    {
-     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-     "date": "2026-11-18",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
-    },
-    {
-     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-     "date": "2026-11-18",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
-     "date": "2026-10-16",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
-     "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
-    },
-    {
-     "title": "Italian DPA fines IQVIA EUR 7 000 000 for unlawful processing of patients’ health data",
-     "date": "2026-10-09",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-iqvia-eur-7-0-c1dcc4",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-iqvia-eur-7-000-000-for-unlawful-processing-of-patients-health-data_en"
-    }
-   ],
-   "obligations": [
-    {
-     "text": "Acompanhamento das orientações e atos de execução aplicáveis antes de decisões de produto.",
-     "reference": "Consultas públicas e agenda",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Alinhamento da documentação interna com a terminologia e expectativas do AI Office.",
-     "reference": "Consultas públicas e agenda",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Participação em consultas e códigos de prática quando existir canal aberto.",
-     "reference": "Consultas públicas e agenda",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Base legal documentada para tratamento de dados pessoais em sistemas de IA.",
-     "reference": "Consultas públicas e agenda",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Avaliação de impacto sobre a proteção de dados (DPIA) quando exigida.",
-     "reference": "Consultas públicas e agenda",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Informação transparente sobre decisões automatizadas e revisão humana efetiva.",
-     "reference": "Consultas públicas e agenda",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en",
-     "confidence": 0.8
-    }
-   ],
-   "risks": [
-    {
-     "text": "Tomar decisão de arquitetura com base em orientação desatualizada.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "text": "Desalinhamento entre o produto e o entendimento da autoridade europeia.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "text": "Custo de retrabalho por implementação tardia de requisitos técnicos.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "text": "Treino ou fine-tuning sem base legal documentada.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "text": "Uso de web scraping e conteúdo pessoal sem avaliação registada.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    }
-   ],
-   "recommended_actions": [
-    {
-     "text": "Assinar as atualizações do AI Office e do registo oficial antes de cada release relevante.",
-     "owner_function": "regulatory-affairs",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
-    },
-    {
-     "text": "Registar em ata a versão da orientação usada para decidir.",
-     "owner_function": "regulatory-affairs",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
-    },
-    {
-     "text": "Envolver produto e jurídico na leitura de novas orientações.",
-     "owner_function": "regulatory-affairs",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
-    },
-    {
-     "text": "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais.",
-     "owner_function": "dpo",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
-    },
-    {
-     "text": "Atualizar a DPIA para os casos de uso afetados pela orientação mais recente.",
-     "owner_function": "dpo",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
-    },
-    {
-     "text": "Formar produto e marketing sobre limites de uso de dados pessoais.",
-     "owner_function": "dpo",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f"
-    }
-   ],
-   "deadlines": [
-    {
-     "date": "2026-07-21",
-     "label": "Data referida no texto oficial",
-     "days_remaining": -149,
-     "norm": "Failure to respect the rights of individuals: The CNIL fined EXTIA EUR 300 000",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "date": "2026-07-21",
-     "label": "Data referida no texto oficial",
-     "days_remaining": -149,
-     "norm": "Failure to respect the rights of individuals: The CNIL fined EXTIA 300 000 EUR",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-6380e0",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
-    },
-    {
-     "date": "2026-10-20",
-     "label": "Data referida no texto oficial",
-     "days_remaining": -58,
-     "norm": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to…",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    }
-   ],
-   "related_acts": [
-    {
-     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA EUR 300 000",
-     "act_type": "Enforcement / sanção",
-     "stage": "Consulta aberta",
-     "date": "2026-09-11",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-bda67f",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-eur-300-000_en"
-    },
-    {
-     "title": "Failure to respect the rights of individuals: The CNIL fined EXTIA 300 000 EUR",
-     "act_type": "Enforcement / sanção",
-     "stage": "Consulta aberta",
-     "date": "2026-09-11",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-failure-to-respect-the-rights-o-6380e0",
-     "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
-    },
-    {
-     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-     "act_type": "Enforcement / sanção",
-     "stage": "A classificar",
-     "date": "2026-12-15",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
-     "act_type": "Enforcement / sanção",
-     "stage": "Em plenário",
-     "date": "2026-09-21",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
-     "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     },
     {
      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
@@ -1411,15 +1420,6 @@
      "priority": "urgent",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
-    },
-    {
-     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-     "act_type": "Enforcement / sanção",
-     "stage": "A classificar",
-     "date": "2026-11-18",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
     }
    ],
    "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
@@ -1441,8 +1441,8 @@
     "Grande empresa",
     "PME (pequena e média empresa)"
    ],
-   "change_count": 41,
-   "cumulative_impact": 85,
+   "change_count": 45,
+   "cumulative_impact": 87,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -1469,6 +1469,14 @@
      "priority": "urgent",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
+    },
+    {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     },
     {
      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
@@ -1501,14 +1509,6 @@
      "priority": "urgent",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-iqvia-eur-7-0-c1dcc4",
      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-iqvia-eur-7-000-000-for-unlawful-processing-of-patients-health-data_en"
-    },
-    {
-     "title": "Italian DPA fines Emirates EUR 180 000 for infringements concerning passengers’ health data",
-     "date": "2026-10-09",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-emirates-eur-704c4d",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-emirates-eur-180-000-for-infringements-concerning-passengers-health-data_en"
     }
    ],
    "obligations": [
@@ -1638,12 +1638,12 @@
      "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
     },
     {
-     "date": "2026-11-13",
+     "date": "2026-02-19",
      "label": "Data referida no texto oficial",
-     "days_remaining": -34,
-     "norm": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo…",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+     "days_remaining": -301,
+     "norm": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     }
    ],
    "related_acts": [
@@ -1675,6 +1675,15 @@
      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
     },
     {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-12-17",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
      "act_type": "Enforcement / sanção",
      "stage": "A classificar",
@@ -1691,15 +1700,6 @@
      "priority": "urgent",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
-     "act_type": "Enforcement / sanção",
-     "stage": "A classificar",
-     "date": "2026-10-16",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
-     "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
     }
    ],
    "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
@@ -1721,8 +1721,8 @@
     "Grande empresa",
     "PME (pequena e média empresa)"
    ],
-   "change_count": 35,
-   "cumulative_impact": 81,
+   "change_count": 39,
+   "cumulative_impact": 83,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -1767,6 +1767,14 @@
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     },
     {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
      "date": "2026-11-18",
      "impact_level": "critical",
@@ -1781,14 +1789,6 @@
      "priority": "urgent",
      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
-     "date": "2026-10-16",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-norwegian-dpa-fines-xandr-eur-8-b9ae2d",
-     "source_url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en"
     }
    ],
    "obligations": [
@@ -1973,13 +1973,13 @@
      "source_url": "https://www.edpb.europa.eu/news/health-data-breach-the-cnil-fined-hopital-prive-de-la-loire-500-000-eur_en"
     },
     {
-     "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
      "act_type": "Enforcement / sanção",
      "stage": "A classificar",
-     "date": "2026-11-18",
+     "date": "2026-12-17",
      "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
     }
    ],
    "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
@@ -2000,7 +2000,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 16,
-   "cumulative_impact": 17,
+   "cumulative_impact": 15,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -2271,7 +2271,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 6,
-   "cumulative_impact": 16,
+   "cumulative_impact": 14,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -2543,7 +2543,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 8,
-   "cumulative_impact": 14,
+   "cumulative_impact": 13,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -2831,7 +2831,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 6,
-   "cumulative_impact": 13,
+   "cumulative_impact": 12,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -3101,7 +3101,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 7,
-   "cumulative_impact": 13,
+   "cumulative_impact": 12,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -3365,6 +3365,268 @@
    "rank": 12
   },
   {
+   "slug": "educacao",
+   "name": "Educação",
+   "en": "Education",
+   "focus": "Avaliação, tutoria automatizada, integridade académica e proteção de menores.",
+   "functions": [
+    "Compliance",
+    "Jurídico",
+    "AI Governance"
+   ],
+   "company_types": [
+    "Grande empresa",
+    "PME (pequena e média empresa)"
+   ],
+   "change_count": 6,
+   "cumulative_impact": 9,
+   "top_priority": "urgent",
+   "top_impact_level": "critical",
+   "recent_changes": [
+    {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "date": "2026-12-15",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "date": "2026-12-17",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
+     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
+     "date": "2026-11-18",
+     "impact_level": "critical",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
+     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
+    },
+    {
+     "title": "EDPB publishes statement on the data protection challenges of smart glasses",
+     "date": "2026-10-13",
+     "impact_level": "medium",
+     "priority": "medium",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-publishes-statement-on-the-6570dd",
+     "source_url": "https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en"
+    },
+    {
+     "title": "Speech by President von der Leyen at the high-level dialogue on ‘Protecting Children's Rights facing Artificial Intelligence'",
+     "date": "2026-09-22",
+     "impact_level": "low",
+     "priority": "monitor",
+     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-1cec3f",
+     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1942"
+    },
+    {
+     "title": "Doorstep by President von der Leyen ahead of the informal meeting of the European Council of 13 November",
+     "date": "2026-11-13",
+     "impact_level": "low",
+     "priority": "monitor",
+     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-fd32bf",
+     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2431"
+    }
+   ],
+   "obligations": [
+    {
+     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Registo do risco e do plano de correção no sistema de compliance.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Revisão contratual com fornecedores quando a decisão envolve terceiros.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Base legal documentada para tratamento de dados pessoais em sistemas de IA.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Avaliação de impacto sobre a proteção de dados (DPIA) quando exigida.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+     "confidence": 0.8
+    },
+    {
+     "text": "Informação transparente sobre decisões automatizadas e revisão humana efetiva.",
+     "reference": "EDPB e proteção de dados em IA",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+     "confidence": 0.8
+    }
+   ],
+   "risks": [
+    {
+     "text": "Repetir o padrão sancionado na sua própria operação.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "text": "Multas de percentagem do volume de negócios global em casos de maior gravidade.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "text": "Medidas corretivas que obrigam a alterar produto já em produção.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "text": "Perda de confiança de clientes e de investidores após incidente público.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "text": "Treino ou fine-tuning sem base legal documentada.",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    }
+   ],
+   "recommended_actions": [
+    {
+     "text": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+     "owner_function": "compliance",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
+    },
+    {
+     "text": "Testar o controlo correspondente no seu próprio processo e registar o resultado.",
+     "owner_function": "compliance",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
+    },
+    {
+     "text": "Levar o caso concreto à reunião de compliance com responsável nomeado.",
+     "owner_function": "compliance",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
+    },
+    {
+     "text": "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais.",
+     "owner_function": "dpo",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
+    },
+    {
+     "text": "Atualizar a DPIA para os casos de uso afetados pela orientação mais recente.",
+     "owner_function": "dpo",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
+    },
+    {
+     "text": "Formar produto e marketing sobre limites de uso de dados pessoais.",
+     "owner_function": "dpo",
+     "priority": "Alta",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
+    }
+   ],
+   "deadlines": [
+    {
+     "date": "2026-10-20",
+     "label": "Data referida no texto oficial",
+     "days_remaining": -58,
+     "norm": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to…",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "date": "2026-02-19",
+     "label": "Data referida no texto oficial",
+     "days_remaining": -301,
+     "norm": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
+     "date": "2026-09-23",
+     "label": "Data referida no texto oficial",
+     "days_remaining": -85,
+     "norm": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to…",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
+     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
+    }
+   ],
+   "related_acts": [
+    {
+     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-12-15",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
+     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
+    },
+    {
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-12-17",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-polish-dpa-fines-food-delivery-019a0d",
+     "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+    },
+    {
+     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
+     "act_type": "Enforcement / sanção",
+     "stage": "A classificar",
+     "date": "2026-11-18",
+     "priority": "urgent",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
+     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
+    },
+    {
+     "title": "EDPB publishes statement on the data protection challenges of smart glasses",
+     "act_type": "Guideline / orientação",
+     "stage": "Em plenário",
+     "date": "2026-10-13",
+     "priority": "medium",
+     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-publishes-statement-on-the-6570dd",
+     "source_url": "https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en"
+    },
+    {
+     "title": "Speech by President von der Leyen at the high-level dialogue on ‘Protecting Children's Rights facing Artificial Intelligence'",
+     "act_type": "Consulta pública",
+     "stage": "A classificar",
+     "date": "2026-09-22",
+     "priority": "monitor",
+     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-1cec3f",
+     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1942"
+    },
+    {
+     "title": "Doorstep by President von der Leyen ahead of the informal meeting of the European Council of 13 November",
+     "act_type": "Consulta pública",
+     "stage": "A classificar",
+     "date": "2026-11-13",
+     "priority": "monitor",
+     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-fd32bf",
+     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2431"
+    }
+   ],
+   "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
+   "rank": 13
+  },
+  {
    "slug": "pharma",
    "name": "Pharma e Life Sciences",
    "en": "Pharma",
@@ -3380,7 +3642,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 4,
-   "cumulative_impact": 10,
+   "cumulative_impact": 9,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -3591,7 +3853,7 @@
     }
    ],
    "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
-   "rank": 13
+   "rank": 14
   },
   {
    "slug": "modelos-de-fundacao",
@@ -3864,243 +4126,6 @@
     }
    ],
    "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
-   "rank": 14
-  },
-  {
-   "slug": "educacao",
-   "name": "Educação",
-   "en": "Education",
-   "focus": "Avaliação, tutoria automatizada, integridade académica e proteção de menores.",
-   "functions": [
-    "Compliance",
-    "Jurídico",
-    "AI Governance"
-   ],
-   "company_types": [
-    "Grande empresa",
-    "PME (pequena e média empresa)"
-   ],
-   "change_count": 5,
-   "cumulative_impact": 7,
-   "top_priority": "urgent",
-   "top_impact_level": "critical",
-   "recent_changes": [
-    {
-     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-     "date": "2026-12-15",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-     "date": "2026-11-18",
-     "impact_level": "critical",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "EDPB publishes statement on the data protection challenges of smart glasses",
-     "date": "2026-10-13",
-     "impact_level": "medium",
-     "priority": "medium",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-publishes-statement-on-the-6570dd",
-     "source_url": "https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en"
-    },
-    {
-     "title": "Speech by President von der Leyen at the high-level dialogue on ‘Protecting Children's Rights facing Artificial Intelligence'",
-     "date": "2026-09-22",
-     "impact_level": "low",
-     "priority": "monitor",
-     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-1cec3f",
-     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1942"
-    },
-    {
-     "title": "Doorstep by President von der Leyen ahead of the informal meeting of the European Council of 13 November",
-     "date": "2026-11-13",
-     "impact_level": "low",
-     "priority": "monitor",
-     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-fd32bf",
-     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2431"
-    }
-   ],
-   "obligations": [
-    {
-     "text": "Verificação preventiva dos controlos equivalente aos que falharam na decisão publicada.",
-     "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Registo do risco e do plano de correção no sistema de compliance.",
-     "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Revisão contratual com fornecedores quando a decisão envolve terceiros.",
-     "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Base legal documentada para tratamento de dados pessoais em sistemas de IA.",
-     "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Avaliação de impacto sobre a proteção de dados (DPIA) quando exigida.",
-     "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-     "confidence": 0.8
-    },
-    {
-     "text": "Informação transparente sobre decisões automatizadas e revisão humana efetiva.",
-     "reference": "EDPB e proteção de dados em IA",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-     "confidence": 0.8
-    }
-   ],
-   "risks": [
-    {
-     "text": "Repetir o padrão sancionado na sua própria operação.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "text": "Multas de percentagem do volume de negócios global em casos de maior gravidade.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "text": "Medidas corretivas que obrigam a alterar produto já em produção.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "text": "Perda de confiança de clientes e de investidores após incidente público.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "text": "Treino ou fine-tuning sem base legal documentada.",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    }
-   ],
-   "recommended_actions": [
-    {
-     "text": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
-     "owner_function": "compliance",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
-    },
-    {
-     "text": "Testar o controlo correspondente no seu próprio processo e registar o resultado.",
-     "owner_function": "compliance",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
-    },
-    {
-     "text": "Levar o caso concreto à reunião de compliance com responsável nomeado.",
-     "owner_function": "compliance",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
-    },
-    {
-     "text": "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais.",
-     "owner_function": "dpo",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
-    },
-    {
-     "text": "Atualizar a DPIA para os casos de uso afetados pela orientação mais recente.",
-     "owner_function": "dpo",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
-    },
-    {
-     "text": "Formar produto e marketing sobre limites de uso de dados pessoais.",
-     "owner_function": "dpo",
-     "priority": "Alta",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3"
-    }
-   ],
-   "deadlines": [
-    {
-     "date": "2026-10-20",
-     "label": "Data referida no texto oficial",
-     "days_remaining": -58,
-     "norm": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to…",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "date": "2026-09-23",
-     "label": "Data referida no texto oficial",
-     "days_remaining": -85,
-     "norm": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to…",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    }
-   ],
-   "related_acts": [
-    {
-     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-     "act_type": "Enforcement / sanção",
-     "stage": "A classificar",
-     "date": "2026-12-15",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-medical-student-fined-eur-20-00-6cc8c3",
-     "source_url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en"
-    },
-    {
-     "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-     "act_type": "Enforcement / sanção",
-     "stage": "A classificar",
-     "date": "2026-11-18",
-     "priority": "urgent",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-business-scho-065211",
-     "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en"
-    },
-    {
-     "title": "EDPB publishes statement on the data protection challenges of smart glasses",
-     "act_type": "Guideline / orientação",
-     "stage": "Em plenário",
-     "date": "2026-10-13",
-     "priority": "medium",
-     "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-publishes-statement-on-the-6570dd",
-     "source_url": "https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en"
-    },
-    {
-     "title": "Speech by President von der Leyen at the high-level dialogue on ‘Protecting Children's Rights facing Artificial Intelligence'",
-     "act_type": "Consulta pública",
-     "stage": "A classificar",
-     "date": "2026-09-22",
-     "priority": "monitor",
-     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-1cec3f",
-     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1942"
-    },
-    {
-     "title": "Doorstep by President von der Leyen ahead of the informal meeting of the European Council of 13 November",
-     "act_type": "Consulta pública",
-     "stage": "A classificar",
-     "date": "2026-11-13",
-     "priority": "monitor",
-     "event_id": "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-fd32bf",
-     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2431"
-    }
-   ],
-   "hedge": "Triagem temática por palavras-chave da fonte oficial. Não confirma enquadramento jurídico de nenhuma empresa.",
    "rank": 15
   },
   {
@@ -4120,7 +4145,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 2,
-   "cumulative_impact": 6,
+   "cumulative_impact": 5,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -4307,7 +4332,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 2,
-   "cumulative_impact": 6,
+   "cumulative_impact": 5,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
@@ -4494,7 +4519,7 @@
     "PME (pequena e média empresa)"
    ],
    "change_count": 2,
-   "cumulative_impact": 4,
+   "cumulative_impact": 3,
    "top_priority": "urgent",
    "top_impact_level": "critical",
    "recent_changes": [
