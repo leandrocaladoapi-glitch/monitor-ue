@@ -1,29 +1,29 @@
 {
  "meta": {
   "generated_from": "data/legislation-eu/*.json",
-  "dataset_execution": "2026-12-17",
-  "reference_date": "2026-12-17",
+  "dataset_execution": "2026-12-18",
+  "reference_date": "2026-12-18",
   "description": "Métricas de qualidade e cobertura da camada de inteligência."
  },
- "events_total": 76,
- "events_published": 76,
+ "events_total": 77,
+ "events_published": 77,
  "events_excluded_low_confidence": 0,
  "events_excluded_no_material_relation": 39,
  "events_without_official_source": 0,
  "events_by_priority": {
   "urgent": 31,
   "high": 5,
-  "medium": 13,
+  "medium": 14,
   "monitor": 27
  },
  "events_by_impact": {
   "critical": 31,
   "high": 5,
-  "medium": 13,
+  "medium": 14,
   "low": 27
  },
  "confidence_min": 0.6,
- "confidence_avg": 0.737,
+ "confidence_avg": 0.738,
  "deadlines_tracked": 54,
  "deadlines_next_90_days": 0,
  "enforcement_cases": 33,
@@ -33,7 +33,7 @@
  "official_hosts": [
   {
    "host": "www.edpb.europa.eu",
-   "citations": 39
+   "citations": 40
   },
   {
    "host": "ec.europa.eu",
