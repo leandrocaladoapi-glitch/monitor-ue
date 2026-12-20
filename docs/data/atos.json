@@ -9,7 +9,7 @@
       "eu_commission": 68
     },
     "indice_total": 108,
-    "execucao": "2026-12-19"
+    "execucao": "2026-12-20"
   },
   "atos": [
     {
@@ -30,8 +30,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:d16c1527bd47dc69",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-18T08:21:05-03:00",
       "id_execucao_primeira": "run_2026_12_18_0821",
       "historico": []
@@ -54,8 +54,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:54a0e43d6444c12c",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -78,8 +78,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:5fd992deb910f350",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -102,8 +102,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f4c4aca80337f66a",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -126,8 +126,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:bc2fae97c4d8a11d",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -198,8 +198,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:8422bab18d6d571a",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-16T12:59:33-03:00",
       "id_execucao_primeira": "run_2026_12_16_1259",
       "historico": []
@@ -246,8 +246,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a4fbcb671976e6fc",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-12-15T22:14:07-03:00",
       "id_execucao_primeira": "run_2026_12_15_2214",
       "historico": []
@@ -654,8 +654,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:fddcdc44097b5446",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-11-26T12:19:35-03:00",
       "id_execucao_primeira": "run_2026_11_26_1219",
       "historico": []
@@ -726,8 +726,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7a4113c888d2a6e2",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -750,8 +750,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b6e3c64e05a9661e",
-      "ultima_verificacao": "2026-12-19T16:56:59-03:00",
-      "ultima_execucao": "run_2026_12_19_1656",
+      "ultima_verificacao": "2026-12-20T07:51:27-03:00",
+      "ultima_execucao": "run_2026_12_20_0751",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -3385,13 +3385,13 @@
         "h": "sha1:7a4113c888d2a6e2",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_edpb_and_dpas_from_countries_and_organisation_with_eu_adequacy_decision_take_stock_of_prog": {
         "h": "sha1:b6e3c64e05a9661e",
         "s": null,
         "d": "2026-11-23T12:59:52-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_the_norwegian_data_protection_authority_fines_social_garden_as_for_publishing_personal_dat": {
         "h": "sha1:9caccb5b75359281",
@@ -3445,49 +3445,49 @@
         "h": "sha1:fddcdc44097b5446",
         "s": null,
         "d": "2026-11-26T12:19:35-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_medical_student_fined_eur_20_000_for_unlawful_processing_of_health_data_and_failure_to_res": {
         "h": "sha1:a4fbcb671976e6fc",
         "s": null,
         "d": "2026-12-15T22:14:07-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_edpb_adopts_opinion_on_processing_of_personal_data_about_criminal_offences_and_approves_fr": {
         "h": "sha1:8422bab18d6d571a",
         "s": null,
         "d": "2026-12-16T12:59:33-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_polish_dpa_fines_courier_company_eur_2_728_232_for_gdpr_breach_en": {
         "h": "sha1:54a0e43d6444c12c",
         "s": null,
         "d": "2026-12-17T17:45:09-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_polish_dpa_fines_housing_community_eur_1_155_for_failing_to_notify_data_breach_en": {
         "h": "sha1:5fd992deb910f350",
         "s": null,
         "d": "2026-12-17T17:45:09-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_polish_dpa_fines_food_delivery_platform_glovo_eur_1_404_000_en": {
         "h": "sha1:f4c4aca80337f66a",
         "s": null,
         "d": "2026-12-17T17:45:09-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_polish_dpa_fines_lumus_foundation_eur_5_220_for_breach_notification_and_dpo_failures_en": {
         "h": "sha1:bc2fae97c4d8a11d",
         "s": null,
         "d": "2026-12-17T17:45:09-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       },
       "edpb_edpb_europa_eu_news_end_of_year_message_from_edpb_chair_anu_talus_en": {
         "h": "sha1:d16c1527bd47dc69",
         "s": null,
         "d": "2026-12-18T08:21:05-03:00",
-        "v": "2026-12-19"
+        "v": "2026-12-20"
       }
     },
     "edps": {}
