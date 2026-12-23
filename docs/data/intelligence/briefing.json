@@ -172,28 +172,28 @@
       "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
      },
      {
+      "date": "2027-12-02",
+      "label": "Data referida no texto oficial",
+      "norm": "entered into force on 27 July 2026",
+      "days_remaining": 344,
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+     },
+     {
+      "date": "2027-12-02",
+      "label": "Data referida no texto oficial",
+      "norm": "political agreement",
+      "days_remaining": 344,
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+     },
+     {
       "date": "2028-08-02",
       "label": "Obrigações de alto risco — Anexo I",
       "norm": "Regulamento (UE) 2026/1744 — Digital Omnibus on AI",
       "days_remaining": 588,
       "event_id": "re_norma_32026r1744",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
-     },
-     {
-      "date": "2028-08-02",
-      "label": "Obrigações de alto risco — Anexo I",
-      "norm": "Regulamento (UE) 2024/1689 — AI Act",
-      "days_remaining": 588,
-      "event_id": "re_norma_32024r1689",
-      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
-     },
-     {
-      "date": "2028-08-02",
-      "label": "Obrigações de alto risco — Anexo I",
-      "norm": "2021/0106(COD)",
-      "days_remaining": 588,
-      "event_id": "re_procedimento_ue-2021-0106-cod",
-      "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
      }
     ],
     "empty_message": "Nenhum prazo futuro datado em fonte oficial nesta janela."
@@ -267,28 +267,28 @@
     "items": [
      {
       "sector": "Cloud",
-      "changes": 49,
+      "changes": 56,
       "slug": "cloud"
      },
      {
       "sector": "AdTech",
-      "changes": 56,
+      "changes": 59,
       "slug": "adtech"
      },
      {
       "sector": "E-commerce",
-      "changes": 55,
+      "changes": 57,
       "slug": "ecommerce"
      },
      {
       "sector": "Provedores de IA",
-      "changes": 44,
+      "changes": 53,
       "slug": "provedores-de-ia"
      },
      {
-      "sector": "Marketplaces",
-      "changes": 53,
-      "slug": "marketplaces"
+      "sector": "SaaS",
+      "changes": 52,
+      "slug": "saas"
      }
     ],
     "empty_message": "Nenhum setor classificado neste recorte."
@@ -331,6 +331,18 @@
        "Data Centers"
       ],
       "source_url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en"
+     },
+     {
+      "title": "entered into force on 27 July 2026",
+      "impact_level": "medium",
+      "priority": "medium",
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9",
+      "sectors": [
+       "Educação",
+       "Provedores de IA",
+       "Recrutamento e Seleção"
+      ],
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
      }
     ],
     "empty_message": "Sem item adicional para acompanhamento; manter a watchlist ativa."
@@ -370,6 +382,18 @@
       "source_url": "https://www.edpb.europa.eu/news/failure-to-respect-the-rights-of-individuals-the-cnil-fined-extia-300-000-eur_en"
      },
      {
+      "title": "other guidelines supporting the implementation of the AI Act",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-supporti-6aa79b",
+      "sectors": [
+       "Cibersegurança",
+       "Modelos de Fundação (GPAI)",
+       "AdTech"
+      ],
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines"
+     },
+     {
       "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
       "impact_level": "critical",
       "priority": "urgent",
@@ -392,18 +416,6 @@
        "AdTech"
       ],
       "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en"
-     },
-     {
-      "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
-      "impact_level": "critical",
-      "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
-      "sectors": [
-       "AdTech",
-       "Cloud",
-       "E-commerce"
-      ],
-      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
      }
     ],
     "empty_message": "Nenhuma mudança crítica nova na fonte oficial neste recorte."
@@ -438,6 +450,19 @@
       "action": "Assinar as atualizações do AI Office e do registo oficial antes de cada release relevante."
      },
      {
+      "title": "other guidelines supporting the implementation of the AI Act",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-supporti-6aa79b",
+      "sectors": [
+       "Cibersegurança",
+       "Modelos de Fundação (GPAI)",
+       "AdTech"
+      ],
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines",
+      "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
+     },
+     {
       "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
       "impact_level": "critical",
       "priority": "urgent",
@@ -462,19 +487,6 @@
       ],
       "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en",
       "action": "Testar resposta a incidentes e reporte nos prazos aplicáveis."
-     },
-     {
-      "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
-      "impact_level": "critical",
-      "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
-      "sectors": [
-       "AdTech",
-       "Cloud",
-       "E-commerce"
-      ],
-      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en",
-      "action": "Atualizar a matriz de risco com o padrão sancionado nesta decisão."
      }
     ],
     "empty_message": "Nenhuma ação obrigatória datada neste recorte; monitorização mantida."
@@ -507,28 +519,28 @@
       "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
      },
      {
+      "date": "2027-12-02",
+      "label": "Data referida no texto oficial",
+      "norm": "entered into force on 27 July 2026",
+      "days_remaining": 344,
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+     },
+     {
+      "date": "2027-12-02",
+      "label": "Data referida no texto oficial",
+      "norm": "political agreement",
+      "days_remaining": 344,
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+     },
+     {
       "date": "2028-08-02",
       "label": "Obrigações de alto risco — Anexo I",
       "norm": "Regulamento (UE) 2026/1744 — Digital Omnibus on AI",
       "days_remaining": 588,
       "event_id": "re_norma_32026r1744",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
-     },
-     {
-      "date": "2028-08-02",
-      "label": "Obrigações de alto risco — Anexo I",
-      "norm": "Regulamento (UE) 2024/1689 — AI Act",
-      "days_remaining": 588,
-      "event_id": "re_norma_32024r1689",
-      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
-     },
-     {
-      "date": "2028-08-02",
-      "label": "Obrigações de alto risco — Anexo I",
-      "norm": "2021/0106(COD)",
-      "days_remaining": 588,
-      "event_id": "re_procedimento_ue-2021-0106-cod",
-      "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
      }
     ],
     "empty_message": "Nenhum prazo futuro datado em fonte oficial nesta janela."
@@ -645,6 +657,18 @@
     "title": "6. Mudanças no AI Act",
     "items": [
      {
+      "title": "other guidelines supporting the implementation of the AI Act",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-supporti-6aa79b",
+      "sectors": [
+       "Cibersegurança",
+       "Modelos de Fundação (GPAI)",
+       "AdTech"
+      ],
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines"
+     },
+     {
       "title": "Regulamento (UE) 2026/1744 — Digital Omnibus on AI",
       "impact_level": "critical",
       "priority": "urgent",
@@ -657,6 +681,18 @@
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
      },
      {
+      "title": "guidelines on the AI system definition of the AI Act",
+      "impact_level": "high",
+      "priority": "high",
+      "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-library-commi-d6378a",
+      "sectors": [
+       "Educação",
+       "Provedores de IA",
+       "Saúde"
+      ],
+      "source_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application"
+     },
+     {
       "title": "Regulamento (UE) 2024/1689 — AI Act",
       "impact_level": "high",
       "priority": "high",
@@ -667,30 +703,6 @@
        "Provedores de IA"
       ],
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
-     },
-     {
-      "title": "2021/0106(COD)",
-      "impact_level": "high",
-      "priority": "high",
-      "event_id": "re_procedimento_ue-2021-0106-cod",
-      "sectors": [
-       "Modelos de Fundação (GPAI)",
-       "Cloud",
-       "Provedores de IA"
-      ],
-      "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
-     },
-     {
-      "title": "2025/2058(INI)",
-      "impact_level": "medium",
-      "priority": "medium",
-      "event_id": "re_procedimento_ue-2025-2058-ini",
-      "sectors": [
-       "Modelos de Fundação (GPAI)",
-       "AdTech",
-       "Cloud"
-      ],
-      "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2025-2058?format=application/ld%2Bjson"
      }
     ],
     "empty_message": "Nenhuma mudança no AI Act / GPAI registada neste recorte."
@@ -700,28 +712,28 @@
     "items": [
      {
       "sector": "Cloud",
-      "changes": 49,
+      "changes": 56,
       "slug": "cloud"
      },
      {
       "sector": "AdTech",
-      "changes": 56,
+      "changes": 59,
       "slug": "adtech"
      },
      {
       "sector": "E-commerce",
-      "changes": 55,
+      "changes": 57,
       "slug": "ecommerce"
      },
      {
       "sector": "Provedores de IA",
-      "changes": 44,
+      "changes": 53,
       "slug": "provedores-de-ia"
      },
      {
-      "sector": "Marketplaces",
-      "changes": 53,
-      "slug": "marketplaces"
+      "sector": "SaaS",
+      "changes": 52,
+      "slug": "saas"
      }
     ],
     "empty_message": "Nenhum setor classificado neste recorte."
@@ -729,6 +741,18 @@
    {
     "title": "8. O que acompanhar na próxima semana",
     "items": [
+     {
+      "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
+      "impact_level": "critical",
+      "priority": "urgent",
+      "event_id": "re_ato_edpb-edpb-europa-eu-news-edpb-harmonises-fining-methodol-afc598",
+      "sectors": [
+       "AdTech",
+       "Cloud",
+       "E-commerce"
+      ],
+      "source_url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en"
+     },
      {
       "title": "Health data breach: the CNIL fined Hôpital Privé de la Loire EUR 500 000",
       "impact_level": "critical",
@@ -764,18 +788,6 @@
        "Cloud"
       ],
       "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
-     },
-     {
-      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-      "impact_level": "critical",
-      "priority": "urgent",
-      "event_id": "re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-meta-eur-805-b9c057",
-      "sectors": [
-       "E-commerce",
-       "AdTech",
-       "Cloud"
-      ],
-      "source_url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en"
      }
     ],
     "empty_message": "Sem item adicional para acompanhamento; manter a watchlist ativa."

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "total": 33,
+  "total": 34,
   "description": "Enforcement monitorado a partir de fontes oficiais (EDPB, EDPS, Comissão e autoridades nacionais citadas nas decisões).",
   "structure": "Evento → empresa/setor → autoridade → base legal → decisão → consequência → lição regulatória.",
   "rule": "A base legal é a indicada pela autoridade na fonte; o monitor não a reinterpreta."
@@ -1474,6 +1474,51 @@
    "source_url": "https://www.edpb.europa.eu/news/data-protection-commission-announces-final-decision-following-inquiry-into-the-health-service_en",
    "official_sources": [
     "https://www.edpb.europa.eu/news/data-protection-commission-announces-final-decision-following-inquiry-into-the-health-service_en"
+   ]
+  },
+  {
+   "id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-supporti-6aa79b",
+   "event": "other guidelines supporting the implementation of the AI Act",
+   "date": "2026-08-02",
+   "authority": "European AI Office",
+   "company_or_sector": "Cibersegurança",
+   "legal_basis": "Base legal não explicitada no resumo oficial — verificar a decisão na fonte oficial.",
+   "legal_basis_confidence": 0.6,
+   "decision": ". Governance and enforcement From 2 August 2026, the AI Office and authorities of the Member States are responsible for implementing, . The AI Office holds enforcement powers over GPAI models. It can request technical documentation, evaluate models, require corrective measures and issue fines for non-compliance. Supporting enforcement, the , the and the steer and advise the . The July 2026 sets out a coordinated approach to help Member States, businesses and public authorities address cybersecu",
+   "consequence": "Na prática, isto altera expectativas sobre como a organização documenta, avalia e supervisiona o uso de IA em Cibersegurança, Modelos de Fundação (GPAI), AdTech.",
+   "regulatory_lesson": "Lição regulatória: o padrão sancionado (base legal, informação ao titular, controlo interno) deve ser testado na própria operação antes da próxima auditoria.",
+   "affected_sectors": [
+    "Cibersegurança",
+    "Modelos de Fundação (GPAI)",
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Provedores de IA",
+    "SaaS"
+   ],
+   "affected_functions": [
+    "Compliance",
+    "Jurídico",
+    "Risk",
+    "Privacy",
+    "Data Protection Officer",
+    "Cybersecurity",
+    "Data Governance",
+    "AI Governance"
+   ],
+   "recommended_actions": [
+    "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+    "Testar o controlo correspondente no seu próprio processo e registar o resultado.",
+    "Levar o caso concreto à reunião de compliance com responsável nomeado.",
+    "Mapear as bases legais de cada caso de uso de IA que trata dados pessoais."
+   ],
+   "impact_level": "critical",
+   "priority": "urgent",
+   "confidence": 0.8,
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines",
+   "official_sources": [
+    "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines"
    ]
   }
  ]

@@ -5,31 +5,31 @@
   "reference_date": "2026-12-23",
   "description": "Métricas de qualidade e cobertura da camada de inteligência."
  },
- "events_total": 77,
- "events_published": 77,
+ "events_total": 89,
+ "events_published": 89,
  "events_excluded_low_confidence": 0,
- "events_excluded_no_material_relation": 41,
+ "events_excluded_no_material_relation": 43,
  "events_without_official_source": 0,
  "events_by_priority": {
-  "urgent": 31,
-  "high": 5,
-  "medium": 14,
-  "monitor": 27
+  "urgent": 32,
+  "high": 7,
+  "medium": 19,
+  "monitor": 31
  },
  "events_by_impact": {
-  "critical": 31,
-  "high": 5,
-  "medium": 14,
-  "low": 27
+  "critical": 32,
+  "high": 7,
+  "medium": 19,
+  "low": 31
  },
  "confidence_min": 0.6,
- "confidence_avg": 0.738,
- "deadlines_tracked": 54,
+ "confidence_avg": 0.744,
+ "deadlines_tracked": 63,
  "deadlines_next_90_days": 0,
- "enforcement_cases": 33,
+ "enforcement_cases": 34,
  "sectors_covered": 21,
  "sectors_total": 24,
- "alerts_generated": 36,
+ "alerts_generated": 39,
  "official_hosts": [
   {
    "host": "www.edpb.europa.eu",
@@ -40,11 +40,19 @@
    "citations": 33
   },
   {
+   "host": "digital-strategy.ec.europa.eu",
+   "citations": 10
+  },
+  {
    "host": "eur-lex.europa.eu",
    "citations": 2
   },
   {
    "host": "data.europarl.europa.eu",
+   "citations": 2
+  },
+  {
+   "host": "www.edps.europa.eu",
    "citations": 2
   }
  ],
@@ -90,6 +98,8 @@
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-de3d16",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-0b7cd4",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-6090b4",
-  "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-531154"
+  "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-531154",
+  "re_ato_edps-edps-europa-eu-data-protection-our-work-publication-b7233f",
+  "re_ato_edps-edps-europa-eu-data-protection-our-work-publication-ea374b"
  ]
 }
