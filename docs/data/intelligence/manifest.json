@@ -1,14 +1,14 @@
 {
  "meta": {
   "generated_from": "data/legislation-eu/*.json",
-  "dataset_execution": "2026-12-22",
-  "reference_date": "2026-12-22",
+  "dataset_execution": "2026-12-23",
+  "reference_date": "2026-12-23",
   "description": "Métricas de qualidade e cobertura da camada de inteligência."
  },
  "events_total": 77,
  "events_published": 77,
  "events_excluded_low_confidence": 0,
- "events_excluded_no_material_relation": 40,
+ "events_excluded_no_material_relation": 41,
  "events_without_official_source": 0,
  "events_by_priority": {
   "urgent": 31,
@@ -53,6 +53,7 @@
   "re_procedimento_ue-2025-2056-ini",
   "re_procedimento_ue-2025-2060-ini",
   "re_procedimento_ue-2025-2112-ini",
+  "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-70607c",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-05d370",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-3cceb7",
   "re_ato_eu-commission-ec-europa-eu-commission-presscorner-detail-e1e332",
