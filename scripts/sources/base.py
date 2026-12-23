@@ -830,7 +830,7 @@ class Fonte:
     def _parser_json(self, dados, canal, topico=None):
         parser = canal.parser
         if parser and parser.startswith("eu:"):
-            import eu_parsers
+            from sources import eu_parsers
             fn = getattr(eu_parsers, parser[3:])
             return fn(dados, canal=canal, topico=topico)
         if parser == "wp_json":
@@ -909,7 +909,7 @@ class Fonte:
                 raise FonteIndisponivel(f"HTML indisponível: {url} ({resp.erro or resp.status})")
             html = resp.texto
             if canal.parser and canal.parser.startswith("eu:"):
-                import eu_parsers
+                from sources import eu_parsers
                 fn = getattr(eu_parsers, canal.parser[3:])
                 extraidos = fn(html, url=url, canal=canal)
                 if not extraidos and len(html) > 5000:
