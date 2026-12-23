@@ -2,8 +2,8 @@
  "meta": {
   "reference_date": "2026-12-23",
   "description": "Calendário regulatório operacional. Cada prazo traz a data escrita na fonte oficial, a norma e a ação necessária.",
-  "total": 54,
-  "upcoming": 6,
+  "total": 63,
+  "upcoming": 10,
   "rule": "Somente datas escritas em texto oficial preservado no dataset; nenhuma data é estimada."
  },
  "milestones": [
@@ -573,6 +573,39 @@
    "source_url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
   },
   {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68_1",
+   "date": "2026-05-07",
+   "days_remaining": -230,
+   "norm": "political agreement",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Plataforma digital / marketplace, Grande empresa, PME (pequena e média empresa)",
+   "affected_functions": [
+    "Recursos Humanos",
+    "Jurídico",
+    "Compliance",
+    "AI Governance",
+    "Regulatory Affairs",
+    "Engenharia / ML",
+    "Product"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Recrutamento e Seleção",
+    "Utilities e Água"
+   ],
+   "action_needed": "Mapear uso de IA em recrutamento e gestão de pessoas.",
+   "priority": "medium",
+   "impact_level": "medium",
+   "urgency": "histórico",
+   "status": "cumprido",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+  },
+  {
    "id": "dl_re_ato_edpb-edpb-europa-eu-news-italian-dpa-fines-emirates-eur-704c4d_1",
    "date": "2026-05-14",
    "days_remaining": -223,
@@ -938,6 +971,39 @@
    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
   },
   {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9_1",
+   "date": "2026-07-27",
+   "days_remaining": -149,
+   "norm": "entered into force on 27 July 2026",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+   "obligation": "Entrada em vigor",
+   "entity": "Plataforma digital / marketplace, Grande empresa, PME (pequena e média empresa)",
+   "affected_functions": [
+    "Recursos Humanos",
+    "Jurídico",
+    "Compliance",
+    "AI Governance",
+    "Regulatory Affairs",
+    "Engenharia / ML",
+    "Product"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Recrutamento e Seleção",
+    "Utilities e Água"
+   ],
+   "action_needed": "Mapear uso de IA em recrutamento e gestão de pessoas.",
+   "priority": "medium",
+   "impact_level": "medium",
+   "urgency": "histórico",
+   "status": "cumprido",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+  },
+  {
    "id": "dl_re_ato_edpb-edpb-europa-eu-news-hellenic-dpa-decision-on-a-data-7634ff_1",
    "date": "2026-07-28",
    "days_remaining": -148,
@@ -973,6 +1039,44 @@
    "basis": "Data escrita no texto oficial preservado no dataset.",
    "event_id": "re_ato_edpb-edpb-europa-eu-news-hellenic-dpa-decision-on-a-data-7634ff",
    "source_url": "https://www.edpb.europa.eu/news/hellenic-dpa-decision-on-a-data-breach-involving-eetaa-sa-as-processor-for-the-ministry-of_en"
+  },
+  {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-supporti-6aa79b_1",
+   "date": "2026-08-02",
+   "days_remaining": -143,
+   "norm": "other guidelines supporting the implementation of the AI Act",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines",
+   "obligation": "Publicação de orientações",
+   "entity": "Grande empresa, Plataforma digital / marketplace, Provedor de cloud, infraestrutura ou capacidade computacional",
+   "affected_functions": [
+    "Compliance",
+    "Jurídico",
+    "Risk",
+    "Privacy",
+    "Data Protection Officer",
+    "Cybersecurity",
+    "Data Governance",
+    "AI Governance"
+   ],
+   "affected_sectors": [
+    "Cibersegurança",
+    "Modelos de Fundação (GPAI)",
+    "AdTech",
+    "Cloud",
+    "E-commerce",
+    "Marketplaces",
+    "Provedores de IA",
+    "SaaS"
+   ],
+   "action_needed": "Atualizar a matriz de risco com o padrão sancionado nesta decisão.",
+   "priority": "urgent",
+   "impact_level": "critical",
+   "urgency": "histórico",
+   "status": "cumprido",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-supporti-6aa79b",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines"
   },
   {
    "id": "dl_re_norma_32024r1689_6",
@@ -1752,6 +1856,73 @@
    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
   },
   {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-library-commi-d6378a_1",
+   "date": "2026-12-02",
+   "days_remaining": -21,
+   "norm": "guidelines on the AI system definition of the AI Act",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Provedor de sistema de IA, Provedor de modelo de uso geral (GPAI), Grande empresa",
+   "affected_functions": [
+    "AI Governance",
+    "Regulatory Affairs",
+    "Jurídico",
+    "Compliance",
+    "Product",
+    "Public Policy",
+    "Engenharia / ML",
+    "Assuntos clínicos / regulatórios"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Saúde",
+    "Utilities e Água"
+   ],
+   "action_needed": "Inventariar sistemas de IA por caso de uso, risco e papel regulatório.",
+   "priority": "high",
+   "impact_level": "high",
+   "urgency": "histórico",
+   "status": "cumprido",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-library-commi-d6378a",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application"
+  },
+  {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-library-commi-0df3a9_1",
+   "date": "2026-12-02",
+   "days_remaining": -21,
+   "norm": "guidelines on prohibited AI practices under the AI Act",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Provedor de sistema de IA, Provedor de modelo de uso geral (GPAI), Grande empresa",
+   "affected_functions": [
+    "AI Governance",
+    "Regulatory Affairs",
+    "Jurídico",
+    "Compliance",
+    "Product",
+    "Public Policy",
+    "Assuntos clínicos / regulatórios",
+    "Data Protection Officer"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Saúde",
+    "Utilities e Água"
+   ],
+   "action_needed": "Inventariar sistemas de IA por caso de uso, risco e papel regulatório.",
+   "priority": "high",
+   "impact_level": "high",
+   "urgency": "histórico",
+   "status": "cumprido",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-library-commi-0df3a9",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+  },
+  {
    "id": "dl_re_norma_32026r1744_5",
    "date": "2027-12-02",
    "days_remaining": 344,
@@ -1854,6 +2025,72 @@
    "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
   },
   {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9_2",
+   "date": "2027-12-02",
+   "days_remaining": 344,
+   "norm": "entered into force on 27 July 2026",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Plataforma digital / marketplace, Grande empresa, PME (pequena e média empresa)",
+   "affected_functions": [
+    "Recursos Humanos",
+    "Jurídico",
+    "Compliance",
+    "AI Governance",
+    "Regulatory Affairs",
+    "Engenharia / ML",
+    "Product"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Recrutamento e Seleção",
+    "Utilities e Água"
+   ],
+   "action_needed": "Mapear uso de IA em recrutamento e gestão de pessoas.",
+   "priority": "medium",
+   "impact_level": "medium",
+   "urgency": "futuro",
+   "status": "pendente",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+  },
+  {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68_2",
+   "date": "2027-12-02",
+   "days_remaining": 344,
+   "norm": "political agreement",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Plataforma digital / marketplace, Grande empresa, PME (pequena e média empresa)",
+   "affected_functions": [
+    "Recursos Humanos",
+    "Jurídico",
+    "Compliance",
+    "AI Governance",
+    "Regulatory Affairs",
+    "Engenharia / ML",
+    "Product"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Recrutamento e Seleção",
+    "Utilities e Água"
+   ],
+   "action_needed": "Mapear uso de IA em recrutamento e gestão de pessoas.",
+   "priority": "medium",
+   "impact_level": "medium",
+   "urgency": "futuro",
+   "status": "pendente",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+  },
+  {
    "id": "dl_re_norma_32026r1744_6",
    "date": "2028-08-02",
    "days_remaining": 588,
@@ -1954,6 +2191,72 @@
    "basis": "Data escrita no texto oficial preservado no dataset.",
    "event_id": "re_procedimento_ue-2021-0106-cod",
    "source_url": "https://data.europarl.europa.eu/api/v2/procedures/2021-0106?format=application/ld%2Bjson"
+  },
+  {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9_3",
+   "date": "2028-08-02",
+   "days_remaining": 588,
+   "norm": "entered into force on 27 July 2026",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Plataforma digital / marketplace, Grande empresa, PME (pequena e média empresa)",
+   "affected_functions": [
+    "Recursos Humanos",
+    "Jurídico",
+    "Compliance",
+    "AI Governance",
+    "Regulatory Affairs",
+    "Engenharia / ML",
+    "Product"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Recrutamento e Seleção",
+    "Utilities e Água"
+   ],
+   "action_needed": "Mapear uso de IA em recrutamento e gestão de pessoas.",
+   "priority": "medium",
+   "impact_level": "medium",
+   "urgency": "futuro",
+   "status": "pendente",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+  },
+  {
+   "id": "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68_3",
+   "date": "2028-08-02",
+   "days_remaining": 588,
+   "norm": "political agreement",
+   "norm_source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens",
+   "obligation": "Data referida no texto oficial",
+   "entity": "Plataforma digital / marketplace, Grande empresa, PME (pequena e média empresa)",
+   "affected_functions": [
+    "Recursos Humanos",
+    "Jurídico",
+    "Compliance",
+    "AI Governance",
+    "Regulatory Affairs",
+    "Engenharia / ML",
+    "Product"
+   ],
+   "affected_sectors": [
+    "Educação",
+    "Provedores de IA",
+    "Recrutamento e Seleção",
+    "Utilities e Água"
+   ],
+   "action_needed": "Mapear uso de IA em recrutamento e gestão de pessoas.",
+   "priority": "medium",
+   "impact_level": "medium",
+   "urgency": "futuro",
+   "status": "pendente",
+   "regulator": "European AI Office",
+   "basis": "Data escrita no texto oficial preservado no dataset.",
+   "event_id": "re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
   }
  ],
  "windows": {
@@ -1963,7 +2266,9 @@
   "d365": [
    "dl_re_norma_32026r1744_5",
    "dl_re_norma_32024r1689_7",
-   "dl_re_procedimento_ue-2021-0106-cod_6"
+   "dl_re_procedimento_ue-2021-0106-cod_6",
+   "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-ai-omnib-3ddfc9_2",
+   "dl_re_ato_ai-office-digital-strategy-ec-europa-eu-en-news-eu-agree-e9df68_2"
   ]
  }
 }

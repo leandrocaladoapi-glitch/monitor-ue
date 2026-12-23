@@ -52,17 +52,27 @@
   {
    "key": "edpb",
    "label": "EDPB e proteção de dados em IA",
-   "events": 39
+   "events": 40
   },
   {
    "key": "enforcement",
    "label": "Enforcement e sanções",
-   "events": 33
+   "events": 34
   },
   {
    "key": "dsa",
    "label": "Digital Services Act",
    "events": 11
+  },
+  {
+   "key": "ai_act",
+   "label": "EU AI Act",
+   "events": 10
+  },
+  {
+   "key": "gpai",
+   "label": "GPAI e modelos de fundação",
+   "events": 7
   },
   {
    "key": "health_data",
@@ -72,6 +82,11 @@
   {
    "key": "cybersecurity",
    "label": "Cibersegurança e resiliência",
+   "events": 7
+  },
+  {
+   "key": "ai_office",
+   "label": "European AI Office",
    "events": 5
   },
   {
@@ -85,24 +100,9 @@
    "events": 4
   },
   {
-   "key": "ai_act",
-   "label": "EU AI Act",
-   "events": 4
-  },
-  {
-   "key": "ai_office",
-   "label": "European AI Office",
-   "events": 3
-  },
-  {
-   "key": "gpai",
-   "label": "GPAI e modelos de fundação",
-   "events": 3
-  },
-  {
    "key": "employment",
    "label": "Trabalho e emprego",
-   "events": 2
+   "events": 4
   },
   {
    "key": "judicial",
@@ -115,6 +115,11 @@
    "events": 2
   },
   {
+   "key": "copyright",
+   "label": "Direitos de autor e conteúdo",
+   "events": 2
+  },
+  {
    "key": "edps",
    "label": "EDPS e instituições da UE",
    "events": 1
@@ -122,11 +127,6 @@
   {
    "key": "competition",
    "label": "Concorrência e mercados digitais",
-   "events": 1
-  },
-  {
-   "key": "copyright",
-   "label": "Direitos de autor e conteúdo",
    "events": 1
   }
  ],
@@ -140,14 +140,22 @@
    "events": 33
   },
   {
+   "name": "European AI Office",
+   "events": 10
+  },
+  {
    "name": "Parlamento Europeu",
    "events": 4
+  },
+  {
+   "name": "EDPS",
+   "events": 2
   }
  ],
  "act_types": [
   {
    "label": "Enforcement / sanção",
-   "events": 33
+   "events": 34
   },
   {
    "label": "Consulta pública",
@@ -155,7 +163,11 @@
   },
   {
    "label": "Guideline / orientação",
-   "events": 11
+   "events": 16
+  },
+  {
+   "label": "Outro documento oficial",
+   "events": 6
   },
   {
    "label": "Regulamento",
@@ -170,37 +182,52 @@
   {
    "slug": "cloud",
    "name": "Cloud",
-   "changes": 49
+   "changes": 56
   },
   {
    "slug": "adtech",
    "name": "AdTech",
-   "changes": 56
+   "changes": 59
   },
   {
    "slug": "ecommerce",
    "name": "E-commerce",
-   "changes": 55
+   "changes": 57
   },
   {
    "slug": "provedores-de-ia",
    "name": "Provedores de IA",
-   "changes": 44
-  },
-  {
-   "slug": "marketplaces",
-   "name": "Marketplaces",
    "changes": 53
   },
   {
    "slug": "saas",
    "name": "SaaS",
-   "changes": 46
+   "changes": 52
+  },
+  {
+   "slug": "marketplaces",
+   "name": "Marketplaces",
+   "changes": 55
   },
   {
    "slug": "saude",
    "name": "Saúde",
-   "changes": 39
+   "changes": 43
+  },
+  {
+   "slug": "bancos",
+   "name": "Bancos",
+   "changes": 8
+  },
+  {
+   "slug": "ciberseguranca",
+   "name": "Cibersegurança",
+   "changes": 9
+  },
+  {
+   "slug": "educacao",
+   "name": "Educação",
+   "changes": 11
   },
   {
    "slug": "martech",
@@ -208,29 +235,19 @@
    "changes": 16
   },
   {
-   "slug": "bancos",
-   "name": "Bancos",
-   "changes": 6
-  },
-  {
    "slug": "data-centers",
    "name": "Data Centers",
-   "changes": 9
+   "changes": 11
   },
   {
    "slug": "energia",
    "name": "Energia",
-   "changes": 7
+   "changes": 9
   },
   {
-   "slug": "ciberseguranca",
-   "name": "Cibersegurança",
-   "changes": 6
-  },
-  {
-   "slug": "educacao",
-   "name": "Educação",
-   "changes": 7
+   "slug": "modelos-de-fundacao",
+   "name": "Modelos de Fundação (GPAI)",
+   "changes": 10
   },
   {
    "slug": "pharma",
@@ -238,18 +255,18 @@
    "changes": 4
   },
   {
-   "slug": "modelos-de-fundacao",
-   "name": "Modelos de Fundação (GPAI)",
-   "changes": 5
+   "slug": "recrutamento",
+   "name": "Recrutamento e Seleção",
+   "changes": 4
+  },
+  {
+   "slug": "utilities",
+   "name": "Utilities e Água",
+   "changes": 6
   },
   {
    "slug": "hr-tech",
    "name": "HR Tech",
-   "changes": 2
-  },
-  {
-   "slug": "recrutamento",
-   "name": "Recrutamento e Seleção",
    "changes": 2
   },
   {
@@ -261,11 +278,6 @@
    "slug": "legaltech",
    "name": "LegalTech",
    "changes": 2
-  },
-  {
-   "slug": "utilities",
-   "name": "Utilities e Água",
-   "changes": 1
   },
   {
    "slug": "manufatura",
