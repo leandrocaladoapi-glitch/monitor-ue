@@ -32,8 +32,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:954e239e37811d19",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -56,8 +56,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a4d8f0b55b6f772b",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T09:20:33-03:00",
       "id_execucao_primeira": "run_2026_12_23_0920",
       "historico": []
@@ -104,8 +104,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:d16c1527bd47dc69",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-18T08:21:05-03:00",
       "id_execucao_primeira": "run_2026_12_18_0821",
       "historico": []
@@ -128,8 +128,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:54a0e43d6444c12c",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -152,8 +152,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:5fd992deb910f350",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -176,8 +176,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f4c4aca80337f66a",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -200,8 +200,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:bc2fae97c4d8a11d",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-17T17:45:09-03:00",
       "id_execucao_primeira": "run_2026_12_17_1745",
       "historico": []
@@ -272,8 +272,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:8422bab18d6d571a",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-16T12:59:33-03:00",
       "id_execucao_primeira": "run_2026_12_16_1259",
       "historico": []
@@ -320,44 +320,11 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a4fbcb671976e6fc",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-15T22:14:07-03:00",
       "id_execucao_primeira": "run_2026_12_15_2214",
       "historico": []
-    },
-    {
-      "id": "ai_office_en_news_commission_launches_challenge_ai_powered_cybersecurity",
-      "orgao": "ai_office",
-      "tipo": "institucional",
-      "titulo": "Commission launches challenge on AI-powered cybersecurity",
-      "descricao": "Event 10 December 2026 <div class=\"ecl-content-block__title",
-      "data": "2026-12-10",
-      "url_oficial": "/en/news/commission-launches-challenge-ai-powered-cybersecurity",
-      "fonte": "European AI Office — Comissão Europeia (digital-strategy) — página da AI Office (políticas e ações)",
-      "canais": [
-        "notícias e comunicados do portal",
-        "página da AI Office (políticas e ações)"
-      ],
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "situacao": null,
-      "tipo_ato": null,
-      "hierarquia": null,
-      "texto_hash": "sha1:0446d6b0518243b6",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
-      "primeira_deteccao": "2026-12-23T14:28:03-03:00",
-      "id_execucao_primeira": "run_2026_12_23_1428",
-      "historico": [
-        {
-          "data_deteccao": "2026-12-24T09:29:39-03:00",
-          "id_execucao": "run_2026_12_24_0929",
-          "campo": "texto",
-          "anterior": "sha1:6f99db5e6e26453a",
-          "novo": "sha1:0446d6b0518243b6"
-        }
-      ]
     },
     {
       "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_ip_26_2481",
@@ -545,8 +512,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:0e297fb3abd01f48",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -569,44 +536,11 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:3a72b1999bbcfff8",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
-    },
-    {
-      "id": "ai_office_en_news_digital_europe_programme_amended_support_deployment_innovative_digital_capacities_across_eu",
-      "orgao": "ai_office",
-      "tipo": "institucional",
-      "titulo": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "descricao": "Press release 02 December 2026 <",
-      "data": "2026-12-02",
-      "url_oficial": "/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
-      "fonte": "European AI Office — Comissão Europeia (digital-strategy) — AI Act — quadro regulatório e implementação",
-      "canais": [
-        "AI Act — quadro regulatório e implementação",
-        "notícias e comunicados do portal"
-      ],
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "situacao": null,
-      "tipo_ato": null,
-      "hierarquia": null,
-      "texto_hash": "sha1:aa91edbe794a4c93",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
-      "primeira_deteccao": "2026-12-23T14:28:03-03:00",
-      "id_execucao_primeira": "run_2026_12_23_1428",
-      "historico": [
-        {
-          "data_deteccao": "2026-12-24T09:29:39-03:00",
-          "id_execucao": "run_2026_12_24_0929",
-          "campo": "texto",
-          "anterior": "sha1:e47703d633d0c1a0",
-          "novo": "sha1:aa91edbe794a4c93"
-        }
-      ]
     },
     {
       "id": "eu_commission_ec_europa_eu_commission_presscorner_detail_en_statement_26_2671",
@@ -842,8 +776,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:fddcdc44097b5446",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-11-26T12:19:35-03:00",
       "id_execucao_primeira": "run_2026_11_26_1219",
       "historico": []
@@ -914,8 +848,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7a4113c888d2a6e2",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -938,8 +872,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b6e3c64e05a9661e",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-11-23T12:59:52-03:00",
       "id_execucao_primeira": "run_2026_11_23_1259",
       "historico": []
@@ -2777,8 +2711,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b9ee680234cffa91",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3062,8 +2996,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f385310e724b12c7",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3086,8 +3020,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:4a3de488342f52f0",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3110,8 +3044,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:9cb6a9671aaf9abe",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3134,8 +3068,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f9497e852940c08b",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3261,6 +3195,86 @@
       "historico": []
     },
     {
+      "id": "ai_office_en_news_commission_launches_challenge_ai_powered_cybersecurity",
+      "orgao": "ai_office",
+      "tipo": "noticia",
+      "titulo": "Commission launches challenge on AI-powered cybersecurity",
+      "descricao": "The European Commission has launched an EU Grand Challenge to help scale European AI-powered cybersecurity solutions. <div class=\"ecl-conten",
+      "data": null,
+      "url_oficial": "/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+      "fonte": "European AI Office — Comissão Europeia (digital-strategy) — notícias e comunicados do portal",
+      "canais": [
+        "notícias e comunicados do portal",
+        "página da AI Office (políticas e ações)"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:6f99db5e6e26453a",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
+      "primeira_deteccao": "2026-12-23T14:28:03-03:00",
+      "id_execucao_primeira": "run_2026_12_23_1428",
+      "historico": [
+        {
+          "data_deteccao": "2026-12-24T09:29:39-03:00",
+          "id_execucao": "run_2026_12_24_0929",
+          "campo": "texto",
+          "anterior": "sha1:6f99db5e6e26453a",
+          "novo": "sha1:0446d6b0518243b6"
+        },
+        {
+          "data_deteccao": "2026-12-24T12:54:11-03:00",
+          "id_execucao": "run_2026_12_24_1254",
+          "campo": "texto",
+          "anterior": "sha1:0446d6b0518243b6",
+          "novo": "sha1:6f99db5e6e26453a"
+        }
+      ]
+    },
+    {
+      "id": "ai_office_en_news_digital_europe_programme_amended_support_deployment_innovative_digital_capacities_across_eu",
+      "orgao": "ai_office",
+      "tipo": "noticia",
+      "titulo": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "descricao": "The Work Programme for the Digital Europe Programme (DIGITAL) 2025-2027, has been amended today to keep pace with Europe’s evolving digital priorities. <img class=\"ecl-content-item__image\" src=\"/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/DSA_variation_v3_W3REBo7ClNb039rqN6HCPAlnoo_2408801_mGY8upNR41r0SRfigTQNIe4Uag_2472391_dFnp8LC6JTjhtZo6TpMr7H3yrU_2492661_u6a",
+      "data": null,
+      "url_oficial": "/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "fonte": "European AI Office — Comissão Europeia (digital-strategy) — notícias e comunicados do portal",
+      "canais": [
+        "AI Act — quadro regulatório e implementação",
+        "notícias e comunicados do portal"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:e47703d633d0c1a0",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
+      "primeira_deteccao": "2026-12-23T14:28:03-03:00",
+      "id_execucao_primeira": "run_2026_12_23_1428",
+      "historico": [
+        {
+          "data_deteccao": "2026-12-24T09:29:39-03:00",
+          "id_execucao": "run_2026_12_24_0929",
+          "campo": "texto",
+          "anterior": "sha1:e47703d633d0c1a0",
+          "novo": "sha1:aa91edbe794a4c93"
+        },
+        {
+          "data_deteccao": "2026-12-24T12:54:11-03:00",
+          "id_execucao": "run_2026_12_24_1254",
+          "campo": "texto",
+          "anterior": "sha1:aa91edbe794a4c93",
+          "novo": "sha1:e47703d633d0c1a0"
+        }
+      ]
+    },
+    {
       "id": "ai_office_en_news_aliexpress_outlines_corrective_measures_terminate_breaches_digital_services_act",
       "orgao": "ai_office",
       "tipo": "noticia",
@@ -3278,8 +3292,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:976db3bea6849fb5",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3302,8 +3316,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:d55ed8d1e12358f7",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3313,7 +3327,7 @@
       "orgao": "ai_office",
       "tipo": "noticia",
       "titulo": "EU ban on AI ‘nudification' apps starts to apply",
-      "descricao": "<ul class=\"ecl-content-block__primary-meta-",
+      "descricao": "<img class=\"ecl-content-item__image\" src=\"/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/DSA_variation_v4_brxGpaXxIqeMmBWnG1sjacn5w_2417851_PSIiDPzXEUQksrj4uHKOOvK94I_2465361_X5cNPGJGMRx3Vr6NgQNulA2ZJ8_2495261_z8MhV3KHTYeCTsXO6pgwplIxeXk_2545611_52oXsXYl6SeLTshg9hKHO1fkk8_256723.png?itok=fm8lMB",
       "data": null,
       "url_oficial": "/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "fonte": "European AI Office — Comissão Europeia (digital-strategy) — notícias e comunicados do portal",
@@ -3325,9 +3339,9 @@
       "situacao": null,
       "tipo_ato": null,
       "hierarquia": null,
-      "texto_hash": "sha1:3dd609d369dbb533",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "texto_hash": "sha1:fb3c4a47f99ee3e5",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": [
@@ -3337,6 +3351,13 @@
           "campo": "texto",
           "anterior": "sha1:fb3c4a47f99ee3e5",
           "novo": "sha1:3dd609d369dbb533"
+        },
+        {
+          "data_deteccao": "2026-12-24T12:54:11-03:00",
+          "id_execucao": "run_2026_12_24_1254",
+          "campo": "texto",
+          "anterior": "sha1:3dd609d369dbb533",
+          "novo": "sha1:fb3c4a47f99ee3e5"
         }
       ]
     },
@@ -3345,7 +3366,7 @@
       "orgao": "ai_office",
       "tipo": "noticia",
       "titulo": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-      "descricao": "The Commission has fined TikTok €1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults. <img class=\"ecl-content-item__image\" src=\"/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/GettyImages1257234836__nantakorn_jeenpueng__iStock_Getty_Im",
+      "descricao": "The Commission has fined TikTok €1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults. <img class=\"ecl-content-item__image\" src=\"/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/DSA_variation_v3_W3REBo7ClNb039rqN6HCPAlno",
       "data": null,
       "url_oficial": "/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
       "fonte": "European AI Office — Comissão Europeia (digital-strategy) — notícias e comunicados do portal",
@@ -3357,9 +3378,9 @@
       "situacao": null,
       "tipo_ato": null,
       "hierarquia": null,
-      "texto_hash": "sha1:d67d23f9b0a477cf",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "texto_hash": "sha1:8b99851b48192ce2",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": [
@@ -3369,6 +3390,13 @@
           "campo": "texto",
           "anterior": "sha1:8b99851b48192ce2",
           "novo": "sha1:d67d23f9b0a477cf"
+        },
+        {
+          "data_deteccao": "2026-12-24T12:54:11-03:00",
+          "id_execucao": "run_2026_12_24_1254",
+          "campo": "texto",
+          "anterior": "sha1:d67d23f9b0a477cf",
+          "novo": "sha1:8b99851b48192ce2"
         }
       ]
     },
@@ -3390,8 +3418,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:516ebb63bc308c0f",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3401,7 +3429,7 @@
       "orgao": "ai_office",
       "tipo": "noticia",
       "titulo": "Executive Vice-President Virkkunen and MEPs reaffirm commitment to an open, free internet at IGF 2026",
-      "descricao": "Executive Vice-President Henna Virkkunen and Members of the European Parliament have issued a statement during the Internet Governance Forum 2026 (IGF), reaffirming their commitment to an open, free, global, interoperable, reliable and secure internet. <img class=\"ecl-content-item__image\" src=\"/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/AdobeStock_460823671__Dilok_Klaisataporn_SYCcaoo3zcDVEGAtVFskWsO6g_2472",
+      "descricao": "Executive Vice-President Henna Virkkunen and Members of the European Parliament have issued a statement during the Internet Governance Forum 2026 (IGF), reaffirming their commitment to an open, free, global, interoperable, reliable and secure internet. <img class=\"ecl-content-item__image\" src=\"/sites/default/files/styles/oe_theme_small_3_2_banner/public/newsroom/items/Grand_Challenge_AI_and_Cyber_3x2_1nrH6gtJEvOy97S6pPJeXt9k8lI_255065.png?itok=FXE1sqeT\" alt=\"Glowin",
       "data": null,
       "url_oficial": "/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
       "fonte": "European AI Office — Comissão Europeia (digital-strategy) — notícias e comunicados do portal",
@@ -3413,9 +3441,9 @@
       "situacao": null,
       "tipo_ato": null,
       "hierarquia": null,
-      "texto_hash": "sha1:81d973980d31001c",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "texto_hash": "sha1:88cafb67a1e592cf",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": [
@@ -3425,6 +3453,13 @@
           "campo": "texto",
           "anterior": "sha1:88cafb67a1e592cf",
           "novo": "sha1:81d973980d31001c"
+        },
+        {
+          "data_deteccao": "2026-12-24T12:54:11-03:00",
+          "id_execucao": "run_2026_12_24_1254",
+          "campo": "texto",
+          "anterior": "sha1:81d973980d31001c",
+          "novo": "sha1:88cafb67a1e592cf"
         }
       ]
     },
@@ -3446,8 +3481,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:4588304f6e8670ec",
-      "ultima_verificacao": "2026-12-23T18:31:44-03:00",
-      "ultima_execucao": "run_2026_12_23_1831",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3470,8 +3505,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:3bd25096f84982bd",
-      "ultima_verificacao": "2026-12-23T18:31:44-03:00",
-      "ultima_execucao": "run_2026_12_23_1831",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3494,8 +3529,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:d0c1319fb9d83af9",
-      "ultima_verificacao": "2026-12-23T18:31:44-03:00",
-      "ultima_execucao": "run_2026_12_23_1831",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3518,8 +3553,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:d0816bbba543dbcf",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3542,8 +3577,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:c16f265614a81fe5",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3566,8 +3601,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:2d943ed1c693afe0",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3590,8 +3625,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:541ae1f0376d0a24",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3614,8 +3649,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:25c44d3298eb182b",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3638,8 +3673,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:3963509849ac6cc3",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3662,8 +3697,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:1d204fba06ee9016",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3686,8 +3721,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:cf1a6e2b3107c68b",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3710,8 +3745,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:109a9c098ff0d613",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3734,8 +3769,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:65d32f8ec9aee914",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3758,8 +3793,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:e7560cf25de18e5a",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3782,8 +3817,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a9eda8a1010329d3",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3806,8 +3841,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:38c3d268d741dbfd",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3830,8 +3865,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:8506a50cde1a4dc9",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3854,8 +3889,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:27492353d59b5721",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3878,8 +3913,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:c494aa2bcb6895ee",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3902,8 +3937,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:51b26f6a92ace5e5",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3926,8 +3961,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:21be996bda6936ef",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3950,8 +3985,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b9b2623caf71ac71",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3974,8 +4009,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f642b7f04dd18a15",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -3998,8 +4033,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:ff352f585aa9ef9d",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4022,8 +4057,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:14d3666918108ea7",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4046,8 +4081,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:5f26f023121c7547",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4070,8 +4105,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:5124e02bc5b7288a",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4094,8 +4129,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:09048cae6df1b691",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4118,8 +4153,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:ebf3e93b17f07db6",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4142,8 +4177,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:c530b4b691f71968",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4166,8 +4201,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:8fba79a6c7b2fe73",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4190,8 +4225,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:39891b2d31a5e54e",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4214,8 +4249,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:c2a63fe884b546ba",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4238,8 +4273,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b34bf5a2dacf32bc",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4262,8 +4297,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:ea18274e7c20763a",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4286,8 +4321,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a7df083d4ce2fbdf",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4310,8 +4345,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:29e776853420a69d",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4334,8 +4369,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:7f14bafe355a2b7b",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4358,8 +4393,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:135a52210392fb51",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4382,8 +4417,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:377fb5d1927cab7e",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4406,8 +4441,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:1817db83c4c6c75b",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4430,8 +4465,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:ab26d76ea6be0d02",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4454,8 +4489,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:aa610e9e0113bf2e",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4478,8 +4513,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:c02c81a941a051ca",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4502,8 +4537,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:dcbd368da38bf01f",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4526,8 +4561,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:0f9c09c900ac5e15",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4550,8 +4585,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:207efabefea106c1",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4574,8 +4609,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:4a3f896a6071201d",
-      "ultima_verificacao": "2026-12-24T09:29:39-03:00",
-      "ultima_execucao": "run_2026_12_24_0929",
+      "ultima_verificacao": "2026-12-24T12:54:11-03:00",
+      "ultima_execucao": "run_2026_12_24_1254",
       "primeira_deteccao": "2026-12-23T14:28:03-03:00",
       "id_execucao_primeira": "run_2026_12_23_1428",
       "historico": []
@@ -4596,13 +4631,13 @@
         "v": "2026-12-24"
       },
       "ai_office_en_news_eu_ban_ai_nudification_apps_starts_apply": {
-        "h": "sha1:3dd609d369dbb533",
+        "h": "sha1:fb3c4a47f99ee3e5",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
         "v": "2026-12-24"
       },
       "ai_office_en_news_commission_fines_tiktok_eur191_billion_breaching_digital_services_act": {
-        "h": "sha1:d67d23f9b0a477cf",
+        "h": "sha1:8b99851b48192ce2",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
         "v": "2026-12-24"
@@ -4614,13 +4649,13 @@
         "v": "2026-12-24"
       },
       "ai_office_en_news_executive_vice_president_virkkunen_and_meps_reaffirm_commitment_open_free_internet_igf_2026": {
-        "h": "sha1:81d973980d31001c",
+        "h": "sha1:88cafb67a1e592cf",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
         "v": "2026-12-24"
       },
       "ai_office_en_news_commission_launches_challenge_ai_powered_cybersecurity": {
-        "h": "sha1:0446d6b0518243b6",
+        "h": "sha1:6f99db5e6e26453a",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
         "v": "2026-12-24"
@@ -4629,16 +4664,16 @@
         "h": "sha1:4588304f6e8670ec",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
-        "v": "2026-12-23"
+        "v": "2026-12-24"
       },
       "ai_office_en_news_commission_seeks_feedback_digital_services_act": {
         "h": "sha1:3bd25096f84982bd",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
-        "v": "2026-12-23"
+        "v": "2026-12-24"
       },
       "ai_office_en_news_digital_europe_programme_amended_support_deployment_innovative_digital_capacities_across_eu": {
-        "h": "sha1:aa91edbe794a4c93",
+        "h": "sha1:e47703d633d0c1a0",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
         "v": "2026-12-24"
@@ -4647,7 +4682,7 @@
         "h": "sha1:d0c1319fb9d83af9",
         "s": null,
         "d": "2026-12-23T14:28:03-03:00",
-        "v": "2026-12-23"
+        "v": "2026-12-24"
       },
       "ai_office_digital_strategy_ec_europa_eu_en_library_commission_decision_establishing_european_ai_office": {
         "h": "sha1:d0816bbba543dbcf",
